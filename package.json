@@ -1,0 +1,22 @@
+{
+  "name": "sbs-ai-presentation",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev:m1": "slidev modulo-1/slides.md --open",
+    "dev:m2": "slidev modulo-2/slides.md --open",
+    "build:m1": "slidev build modulo-1/slides.md",
+    "build:m2": "slidev build modulo-2/slides.md",
+    "export:m1": "slidev export modulo-1/slides.md",
+    "export:m2": "slidev export modulo-2/slides.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.49.0",
+    "@slidev/theme-default": "^0.21.2",
+    "@slidev/theme-seriph": "^0.21.3",
+    "vue": "^3.4.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "vue-demi"]
+  }
+}
