@@ -30,6 +30,36 @@ referencias.md               Leituras recomendadas
 docs/superpowers/            Spec e planos (processo de design)
 ```
 
+## Demos
+
+Cada demo é auto-contida em `demos/<nome>/`. Veja o README de cada uma.
+
+### `demos/inspecao-pipeline/` (Caso C)
+
+Pipeline Python que analisa formulários de inspeção via embeddings + clustering + LLM.
+
+```bash
+cd demos/inspecao-pipeline
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+echo 'OPENAI_API_KEY=sk-...' > .env
+python pipeline.py
+```
+
+### `demos/poupix-mcp-readonly/` (Caso B)
+
+Servidor MCP em Python que expõe um Postgres (snapshot sintético do Poupix) ao Claude Desktop. Requer Docker.
+
+```bash
+cd demos/poupix-mcp-readonly
+docker compose up -d
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env  # setar OPENAI_API_KEY
+python scripts/ingest_handbook.py
+# Conectar ao Claude Desktop seguindo demos/poupix-mcp-readonly/README.md
+```
+
 ## Conteúdo
 
 Spec completa: [docs/superpowers/specs/2026-05-11-sbs-ai-presentation-design.md](docs/superpowers/specs/2026-05-11-sbs-ai-presentation-design.md)
