@@ -423,3 +423,300 @@ Quando o problema é combinatório/numérico — LLM **não substitui** a matem�
 </div>
 
 </div>
+
+<!-- BLOCO 4 · MCP — coração do módulo (20min) -->
+
+---
+layout: section
+---
+
+# 3 · MCP
+
+Model Context Protocol — o coração de hoje.
+
+---
+layout: center
+---
+
+# O que é MCP, em uma frase
+
+<div class="pt-8 text-2xl text-center">
+Protocolo padrão pra <strong>conectar LLMs a sistemas externos</strong>.
+</div>
+
+<div class="pt-12 grid grid-cols-2 gap-8 text-sm">
+
+<div>
+
+**USB é pra periféricos.**
+Você pluga um teclado em qualquer computador, funciona.
+
+</div>
+
+<div>
+
+**MCP é pra LLMs.**
+Você pluga um MCP server no Claude / ChatGPT / Cursor, funciona em todos.
+
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# Skill ad-hoc vs MCP completo
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+## Skill ad-hoc (script)
+
+```python
+# script.py
+def listar_pedidos(status):
+    return db.query(...)
+
+def listar_normas(termo):
+    return rag.search(...)
+
+# E aí no prompt...
+"""Aqui estão os pedidos: {listar_pedidos('pendente')}
+Pergunta: ..."""
+```
+
+✓ Rápido de montar
+✗ Acoplado a um caso/script
+✗ Não reaproveitável
+✗ Sem padrão
+
+</div>
+
+<div>
+
+## MCP completo (server)
+
+```python
+# server.py
+@mcp.tool()
+def listar_pedidos(status: str) -> dict:
+    """Lista pedidos por status."""
+    ...
+
+@mcp.tool()
+def listar_normas(termo: str) -> dict:
+    """Busca normas internas."""
+    ...
+
+mcp.run()
+```
+
+✓ Reaproveitável em qualquer LLM cliente
+✓ Spec da tool gerada automaticamente
+✓ Padrão da indústria
+✗ Setup um pouco maior
+
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# Um MCP por domínio
+
+<div class="pt-4">
+
+No SBS hipotético, faria sentido ter **vários MCP servers**, cada um cuidando de uma área:
+
+</div>
+
+<div class="pt-4 grid grid-cols-3 gap-4 text-sm">
+
+<div class="border border-gray-700 p-3 rounded">
+
+### `auditoria-mcp`
+
+Tools:
+- `listar_inspecoes`
+- `relatorio_nao_conformidades`
+- `historico_lote`
+
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+
+### `logistica-mcp`
+
+Tools:
+- `listar_pedidos`
+- `status_rota`
+- `disponibilidade_motorista`
+
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+
+### `frutas-mcp`
+
+Tools:
+- `lotes_no_estoque`
+- `classificacao_qualidade`
+- `previsao_vencimento`
+
+</div>
+
+</div>
+
+<div class="pt-8 opacity-70">
+<strong>Por quê separar?</strong> Cada MCP tem suas permissões, suas dependências, sua equipe. Mesma lógica de microservices.
+</div>
+
+---
+layout: default
+---
+
+# Anatomia de um MCP server
+
+```python {all|1|3|5-9|11-15|17}
+from mcp.server.fastmcp import FastMCP
+
+mcp = FastMCP("poupix-readonly")
+
+@mcp.tool()
+def describe_modules() -> dict:
+    """Lista módulos do Poupix. Use primeiro pra entender estrutura."""
+    return _introspect_schema()
+
+@mcp.tool()
+def query(sql: str) -> dict:
+    """Executa SQL contra o Poupix. Role read-only."""
+    if has_dangerous_keyword(sql):
+        return {"error": "Comando proibido."}
+    return _run(sql)
+
+mcp.run()
+```
+
+<div class="pt-4 text-sm opacity-70">
+3 elementos: <strong>FastMCP("nome")</strong> · <strong>@mcp.tool() + docstring</strong> (descrição vai pro LLM) · <strong>mcp.run()</strong>
+</div>
+
+---
+layout: default
+---
+
+# Demo · o Poupix MCP, completo
+
+<<< @/../demos/poupix-mcp-readonly/server.py {all|5-6|10-12|14|17-24|27-37|40-49|52-53}
+
+---
+layout: two-cols
+---
+
+# Tool · `describe_modules`
+
+<<< @/../demos/poupix-mcp-readonly/tools/describe_modules.py {23-48}
+
+::right::
+
+# Tool · `search_docs`
+
+<<< @/../demos/poupix-mcp-readonly/tools/search_docs.py {14-17|30-35}
+
+<div class="pt-4 text-sm opacity-70">
+<code>query</code> tem proteções extras — ver código.
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Demo · ao vivo
+
+<div class="pt-8 text-xl">
+Vamos abrir o Claude Desktop e fazer 3 perguntas pro Poupix MCP.
+</div>
+
+<div class="pt-6 grid grid-cols-3 gap-4 text-sm">
+
+<div class="border border-gray-700 rounded p-3">
+
+**1.** "Quais módulos existem no Poupix?"
+
+</div>
+
+<div class="border border-gray-700 rounded p-3">
+
+**2.** "Quem são os 5 actors com mais transações?"
+
+</div>
+
+<div class="border border-gray-700 rounded p-3">
+
+**3.** "O que é uma SubTransaction?"
+
+</div>
+
+</div>
+
+<div class="pt-8 opacity-70">
+Observem o Claude <strong>encadeando</strong> as tools: <code>search_docs</code> → <code>describe_modules</code> → <code>query</code>.
+</div>
+
+<!--
+DEMO AO VIVO. Se falhar, screenshots em assets/.
+Tempo: até 8min. Pode estourar — combinado.
+-->
+
+---
+layout: default
+---
+
+# Segurança · no banco, não na app
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+## ❌ Não confie na app
+
+```python
+@mcp.tool()
+def query(sql: str):
+    if "DELETE" in sql.upper():
+        return {"error": "..."}
+    return execute(sql)
+```
+
+LLM pode contornar (concatenação, comentários, encoding).
+
+</div>
+
+<div>
+
+## ✓ Confie no banco
+
+```sql
+CREATE ROLE mcp_readonly LOGIN ...;
+GRANT USAGE ON SCHEMA public TO mcp_readonly;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO mcp_readonly;
+```
+
+Mesmo que o LLM mande DELETE, o banco recusa.
+
+</div>
+
+</div>
+
+<div class="pt-8 text-center text-xl">
+<strong>Defesa em profundidade:</strong> as duas camadas, sempre.
+</div>
+
+<div class="pt-2 text-center opacity-70 text-sm">
+Mesma arquitetura no Sítio Barreiras: role read-only no Postgres + tools modulares.
+</div>

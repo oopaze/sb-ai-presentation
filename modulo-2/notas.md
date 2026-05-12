@@ -51,3 +51,30 @@
 - 0:12 — 0:14 → function calling
 - 0:14 — 0:16 → RAG (curto)
 - 0:16 — 0:20 → exemplo roteirização
+
+---
+
+## Bloco 4 · MCP — coração do módulo · 20min
+
+**Tempo-alvo:** 20min — mas é flexível pra cima.
+
+**Falas-chave:**
+- "MCP é pra LLM o que USB foi pra periféricos. Pluga e funciona."
+- No slide skill vs MCP: "skill é OK pra prototipar. MCP é OK pra ter em produção."
+- Demo ao vivo: deixar Claude trabalhar. Não correr.
+- Slide de segurança: "Read-only **no banco**. Não na app. **Sempre.**"
+
+**Cronometragem:**
+- 0:20 — 0:22 → o que é MCP
+- 0:22 — 0:24 → skill vs MCP
+- 0:24 — 0:26 → um MCP por domínio
+- 0:26 — 0:28 → anatomia
+- 0:28 — 0:30 → server.py walkthrough
+- 0:30 — 0:32 → 2 tools walkthrough
+- 0:32 — 0:38 → **DEMO AO VIVO** (6min, pode estourar)
+- 0:38 — 0:40 → segurança no banco
+
+**Plano B se a demo falhar:**
+1. Mostrar screenshots em `modulo-2/assets/poupix-mcp-claude-*.png` (a capturar depois)
+2. Mostrar a saída de cada tool diretamente via `psql` ou `python -c "from tools.query import query; print(query('SELECT ...'))"`
+3. Última opção: vídeo curto gravado anteriormente.
