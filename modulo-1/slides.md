@@ -13,14 +13,14 @@ drawings:
 transition: slide-left
 mdc: true
 layout: cover
-background: ./assets/hero-leaves.jpg
+background: ./assets/hero-cover.jpg
 ---
 
-<div class="absolute inset-0 bg-gradient-to-b from-white/85 via-white/70 to-white/95"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-white/70 via-white/40 to-white/90"></div>
 
 <div class="relative">
 
-<div class="flex justify-center gap-3 text-3xl opacity-80 pb-4" style="color: var(--sbs-green-700)">
+<div class="flex justify-center gap-3 text-3xl pb-4" style="color: var(--sbs-green-800)">
   <ph-leaf />
   <ph-leaf />
   <ph-leaf />
@@ -505,7 +505,8 @@ Audiência vai pegar o ritmo e começar a fazer essas perguntas sozinha.
 -->
 
 ---
-layout: default
+layout: image-right
+image: ./assets/caso-a-truck.jpg
 ---
 
 <div class="text-5xl sbs-icon pb-2"><ph-truck /></div>
@@ -569,7 +570,8 @@ Repetir: "IA generativa não resolve problema combinatório. Otimização resolv
 -->
 
 ---
-layout: default
+layout: image-right
+image: ./assets/caso-b-dashboard.jpg
 ---
 
 <div class="text-5xl sbs-icon pb-2"><ph-chat-circle-text /></div>
@@ -631,7 +633,8 @@ A demo técnica disso fica pro Módulo 2.
 </div>
 
 ---
-layout: default
+layout: image-right
+image: ./assets/caso-c-fruits.jpg
 ---
 
 <div class="text-5xl sbs-icon pb-2"><ph-clipboard-text /></div>
