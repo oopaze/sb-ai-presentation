@@ -111,3 +111,20 @@
 **Cronometragem:**
 - 0:52 — 0:55 → armadilhas
 - 0:55 — 0:57 → checklist
+
+---
+
+## Bloco 7 · Fechamento + Q&A · resto
+
+**Tempo-alvo:** 3–5min (final aberto pra perguntas)
+
+**Vibe:** fechamento elegante. Recap dos grandes temas. Abertura pra Q&A ao vivo.
+
+**Falas-chave:**
+- "Quem quiser contribuir caso novo, abre PR no repo."
+- "Se sobrar tempo, abrimos o Claude e vocês perguntam o que quiserem ao Poupix."
+
+**Cronometragem:**
+- 0:57 — 0:60 → recap ("o que vocês levam pra casa")
+- 0:60 — 0:62 → repo
+- 0:62+ → Q&A aberta

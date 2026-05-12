@@ -894,3 +894,100 @@ Não precisa responder TUDO antes de começar. Mas tem que <strong>saber a pergu
 </div>
 
 </v-click>
+
+<!-- BLOCO 7 · Fechamento + Q&A (resto) -->
+
+---
+layout: section
+---
+
+# 6 · Pra fechar
+
+---
+layout: center
+---
+
+# O que vocês levam pra casa
+
+<div class="space-y-5 pt-4">
+
+<v-clicks>
+
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
+<div>
+
+**Padrões de integração** — espectro de 6: prompt, few-shot, function calling, tool use, RAG, agents, MCP.
+
+</div>
+</div>
+
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
+<div>
+
+**MCP é o padrão da indústria** — escolham MCP completo quando o caso for de produção.
+
+</div>
+</div>
+
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
+<div>
+
+**Segurança no banco, não na app** — role read-only, defesa em profundidade.
+
+</div>
+</div>
+
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
+<div>
+
+**IA é peça** — pipeline com IA, agente com IA, MCP com IA. IA não é o sistema inteiro.
+
+</div>
+</div>
+
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
+<div>
+
+**Eval é não-negociável** — mede ou tá no escuro.
+
+</div>
+</div>
+
+</v-clicks>
+
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Repositório
+
+<div class="pt-6 text-lg">
+<code>github.com/...</code>
+</div>
+
+<div class="pt-8 text-sm opacity-70">
+Slides, demos, snapshot do Poupix MCP, playbook, referências.
+</div>
+
+<div class="pt-8 text-sm">
+Issues e PRs bem-vindos. Especialmente pra adicionar casos novos do Sítio Barreiras.
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Perguntas?
+
+<div class="pt-12 opacity-70">
+E se sobrar tempo: vamos abrir o Claude Desktop e brincar.
+</div>
