@@ -720,3 +720,92 @@ Mesmo que o LLM mande DELETE, o banco recusa.
 <div class="pt-2 text-center opacity-70 text-sm">
 Mesma arquitetura no Sítio Barreiras: role read-only no Postgres + tools modulares.
 </div>
+
+<!-- BLOCO 5 · Demo · análise de inspeção (12min) -->
+
+---
+layout: section
+---
+
+# 4 · Pipeline com IA
+
+Demo · análise de inspeções (caso C).
+
+---
+layout: center
+---
+
+# Recap do caso C
+
+<div class="pt-4 text-lg text-center">
+80 formulários de inspeção. Texto livre. Hoje, leitura manual.
+</div>
+
+<div class="pt-8 text-center">
+<strong>Pergunta:</strong> que padrões aparecem mais? Quais não-conformidades repetem?
+</div>
+
+---
+layout: default
+---
+
+# Arquitetura
+
+<div class="pt-6 flex justify-center">
+
+<div class="space-y-3 text-center">
+
+<div class="border border-gray-700 px-6 py-2 rounded">**Ingest** · CSV → lista de Inspecao</div>
+
+<div class="text-2xl opacity-50">↓</div>
+
+<div class="border border-gray-700 px-6 py-2 rounded">**Embed** · OpenAI text-embedding-3-small</div>
+
+<div class="text-2xl opacity-50">↓</div>
+
+<div class="border border-gray-700 px-6 py-2 rounded">**Cluster** · KMeans (k via silhouette)</div>
+
+<div class="text-2xl opacity-50">↓</div>
+
+<div class="border border-gray-700 px-6 py-2 rounded">**Summarize** · gpt-4o-mini gera título + resumo por cluster</div>
+
+<div class="text-2xl opacity-50">↓</div>
+
+<div class="border border-gray-700 px-6 py-2 rounded">**Relatório markdown**</div>
+
+</div>
+
+</div>
+
+<div class="pt-6 text-center text-sm opacity-70">
+O LLM é uma <strong>peça</strong> do pipeline. Não é o pipeline inteiro.
+</div>
+
+---
+layout: default
+---
+
+# Walk-through · `pipeline_runner.py`
+
+<<< @/../demos/inspecao-pipeline/pipeline_runner.py {all|1-9|11-27|28-46}
+
+---
+layout: center
+class: text-center
+---
+
+# Demo · ao vivo
+
+<div class="pt-4 text-xl">
+<code>python pipeline.py</code>
+</div>
+
+<div class="pt-8 opacity-70">
+Espera-se relatório com 4–6 clusters (refrigeração, calibre, ferida, etiquetagem...).
+<br>Cada cluster com título, resumo, exemplos.
+</div>
+
+<!--
+DEMO. Rodar do terminal compartilhado. Mostrar tempo de execução (deve ficar abaixo de 1min).
+Se falhar: usar a saída salva em assets/inspecao-pipeline-output.md (a gerar antes da apresentação real).
+-->

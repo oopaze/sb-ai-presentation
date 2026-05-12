@@ -78,3 +78,22 @@
 1. Mostrar screenshots em `modulo-2/assets/poupix-mcp-claude-*.png` (a capturar depois)
 2. Mostrar a saída de cada tool diretamente via `psql` ou `python -c "from tools.query import query; print(query('SELECT ...'))"`
 3. Última opção: vídeo curto gravado anteriormente.
+
+---
+
+## Bloco 5 · Demo · análise de inspeção · 12min (extensível)
+
+**Tempo-alvo:** 12min — pode estender se a discussão render.
+
+**Falas-chave:**
+- "Esse é um exemplo de **IA como peça de software**. Não 'a IA fez tudo'."
+- "K é escolhido por silhouette — não chuto. Métrica de qualidade do cluster."
+- Apontar: "summarize_cluster usa gpt-4o-mini. Custo? <1 cent por execução."
+
+**Cronometragem:**
+- 0:40 — 0:42 → recap caso C
+- 0:42 — 0:44 → arquitetura
+- 0:44 — 0:48 → walk-through
+- 0:48 — 0:52 → demo ao vivo (4min)
+
+**Plano B:** abrir `modulo-2/assets/inspecao-pipeline-output.md` gerado previamente.
