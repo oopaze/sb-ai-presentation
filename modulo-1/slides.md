@@ -82,3 +82,141 @@ Demo técnica e fundo de arquitetura ficam pro Módulo 2 — só engenharia.
 <!--
 Mencionar: "os blocos 4 e 5 são o que vocês mais vão usar no dia a dia."
 -->
+
+<!-- BLOCO 2 · O que é IA, do jeito honesto (7min) -->
+
+---
+layout: section
+---
+
+# 1 · O que é IA, do jeito honesto
+
+---
+layout: center
+---
+
+# A confusão começa no nome
+
+**"IA"** virou guarda-chuva pra coisas muito diferentes:
+
+<v-clicks>
+
+- A foto do celular que reconhece seu rosto
+- O Netflix que recomenda série
+- O antifraude do banco
+- O ChatGPT que escreve email
+- O carro que faz parking sozinho
+
+</v-clicks>
+
+<v-click>
+
+<div class="pt-8 text-xl">
+São todas IA — mas <strong>nem todas são a mesma coisa</strong>.
+</div>
+
+</v-click>
+
+---
+layout: two-cols
+---
+
+# Duas famílias grandes
+
+## IA tradicional
+
+- Treinada pra **uma tarefa específica**
+- Vê foto → reconhece rosto
+- Vê histórico → recomenda filme
+- Vê padrão → detecta fraude
+
+**Está em produção há décadas.**
+
+::right::
+
+## IA generativa (LLMs)
+
+- Treinada pra **gerar texto, código, imagem**
+- Conversa, escreve, resume, traduz
+- Cria conteúdo novo
+
+**É o ChatGPT, Claude, Gemini, Copilot.**
+
+<div class="pt-8 opacity-70">
+São tecnologias diferentes. Resolvem problemas diferentes. Custam diferente.
+</div>
+
+<!--
+Esse slide é a ÂNCORA do critério que vamos construir nos próximos blocos.
+"Sempre que alguém disser 'vamos usar IA', a primeira pergunta é: qual família?"
+-->
+
+---
+layout: default
+---
+
+# O que é um LLM, sem matemática
+
+<div class="grid grid-cols-2 gap-8 pt-4">
+
+<div>
+
+**1. Ele prevê a próxima palavra**
+
+Dado o texto "O sol é amarelo e o céu é...", ele calcula qual palavra é mais provável vir a seguir.
+
+**2. Ele aprendeu lendo a internet inteira**
+
+Bilhões de páginas, livros, código. Memorizou padrões — não fatos.
+
+</div>
+
+<div>
+
+**3. "Mais provável" não é "verdade"**
+
+Se a internet diz muita bobagem sobre algo, ele vai repetir bobagem com confiança.
+
+**4. Cada resposta começa do zero**
+
+Sem memória entre conversas (a menos que você dê contexto manualmente).
+
+</div>
+
+</div>
+
+<!--
+Aqui é onde a Produto e a gerente devem fazer a conexão.
+Repetir: "ele prevê palavra. Por isso ele inventa coisas plausíveis quando não sabe. Isso é alucinação."
+-->
+
+---
+layout: center
+class: text-center
+---
+
+# Por que ele parece tão inteligente?
+
+<v-clicks>
+
+- **Generalização aparente** — viu tanto texto que parece raciocinar
+- **Fluência** — escreve melhor que muita gente, mas isso ≠ estar certo
+- **Resposta em tempo real** — passa a sensação de "ele entendeu"
+
+</v-clicks>
+
+<v-click>
+
+<div class="pt-8 text-xl text-red-400">
+A consequência: <strong>ele erra com confiança</strong>.
+</div>
+
+<div class="pt-2 opacity-70">
+A gente chama de <strong>alucinação</strong>. Vamos falar mais sobre isso no bloco 4.
+</div>
+
+</v-click>
+
+<!--
+Plantar a semente: "ele erra com confiança" — vai ser citado várias vezes nos blocos seguintes.
+-->
