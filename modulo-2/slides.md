@@ -202,3 +202,224 @@ layout: center
 </div>
 
 </v-click>
+
+<!-- BLOCO 3 · Padrões de integração (12min) -->
+
+---
+layout: section
+---
+
+# 2 · Padrões de integração
+
+O espectro completo.
+
+---
+layout: default
+---
+
+# O espectro — do mais simples ao mais complexo
+
+<div class="pt-4 space-y-3 text-sm">
+
+<v-clicks>
+
+<div class="flex items-center gap-4 border border-gray-700 p-3 rounded">
+<div class="text-2xl">1️⃣</div>
+<div><strong>Prompt direto</strong> — só uma instrução. Use quando o conhecimento geral basta.</div>
+</div>
+
+<div class="flex items-center gap-4 border border-gray-700 p-3 rounded">
+<div class="text-2xl">2️⃣</div>
+<div><strong>Few-shot</strong> — exemplos no prompt. Use quando quer formato específico ou ensinar padrão.</div>
+</div>
+
+<div class="flex items-center gap-4 border border-gray-700 p-3 rounded">
+<div class="text-2xl">3️⃣</div>
+<div><strong>Function calling / tool use</strong> — LLM chama funções suas. Use quando precisa agir no mundo.</div>
+</div>
+
+<div class="flex items-center gap-4 border border-gray-700 p-3 rounded">
+<div class="text-2xl">4️⃣</div>
+<div><strong>RAG</strong> — busca em base sua, injeta no prompt. Use quando precisa de conhecimento específico seu.</div>
+</div>
+
+<div class="flex items-center gap-4 border border-gray-700 p-3 rounded">
+<div class="text-2xl">5️⃣</div>
+<div><strong>Agent</strong> — LLM em loop com tools. Use quando a tarefa exige múltiplos passos planejados pelo LLM.</div>
+</div>
+
+<div class="flex items-center gap-4 border border-gray-700 p-3 rounded">
+<div class="text-2xl">6️⃣</div>
+<div><strong>MCP</strong> — protocolo padronizado pra expor tools. Coração do próximo bloco.</div>
+</div>
+
+</v-clicks>
+
+</div>
+
+---
+layout: two-cols
+---
+
+# Prompt direto e few-shot
+
+## Prompt direto
+
+```python
+"Resume este email em 2 frases:
+{email}"
+```
+
+Bom pra: resumo, geração de texto, classificação simples.
+
+::right::
+
+## Few-shot
+
+```python
+"""Classifique a reclamação como:
+- urgente, normal, baixa
+
+Exemplos:
+Reclamação: 'Não recebi'
+Categoria: urgente
+
+Reclamação: 'Embalagem amassada'
+Categoria: baixa
+
+Reclamação: {nova}
+Categoria:"""
+```
+
+Bom pra: ensinar padrão sem fine-tuning.
+
+---
+layout: default
+---
+
+# Function calling / tool use
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**O que é:** você declara funções pro LLM. Ele decide quando chamar uma e com que argumentos.
+
+```python
+tools = [{
+  "type": "function",
+  "function": {
+    "name": "listar_pedidos",
+    "description": "Lista pedidos por status",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "status": {"type": "string"}
+      }
+    }
+  }
+}]
+```
+
+</div>
+
+<div>
+
+**Fluxo:**
+
+1. LLM recebe a tool spec
+2. Usuário pergunta algo
+3. LLM responde *"chame `listar_pedidos(status='pendente')`"*
+4. **Você** executa a função
+5. Devolve o resultado pro LLM
+6. LLM compõe a resposta final
+
+**Lição:** o LLM **não executa nada**. Você executa, ele decide o quê e quando.
+
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# RAG · em uma frase
+
+<div class="pt-6 text-center text-2xl">
+Antes de perguntar pro LLM, <strong>busque no seu banco / base de conhecimento</strong> e <strong>cole no prompt</strong>.
+</div>
+
+<div class="pt-8 grid grid-cols-3 gap-4 text-sm">
+
+<div class="border border-gray-700 p-3 rounded">
+
+**1. Embed**
+
+Cada doc seu vira vetor (embedding).
+
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+
+**2. Index**
+
+Vetores ficam num vector store (pgvector, FAISS, Pinecone).
+
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+
+**3. Retrieve**
+
+Pergunta vira vetor → busca vetores próximos → recupera top-k chunks.
+
+</div>
+
+</div>
+
+<div class="pt-6 text-center opacity-70 text-sm">
+Detalhes técnicos no próximo bloco — RAG aparece como uma das tools do MCP.
+</div>
+
+---
+layout: default
+---
+
+# Exemplo · roteirização (otimização + LLM)
+
+<div class="pt-4 grid grid-cols-2 gap-6">
+
+<div>
+
+**O problema:**
+
+Roteirizar 15 entregas com restrições de janela, motorista, combustível.
+
+**Análise honesta:**
+
+A parte difícil é otimização combinatória — algoritmo clássico (OR-Tools, etc.) faz melhor que qualquer LLM.
+
+**LLM entra como:**
+
+Interface conversacional sobre o otimizador.
+
+</div>
+
+<div>
+
+**Padrão recomendado:**
+
+**Tool use** com 2 tools:
+- `gerar_rota(restricoes)` → chama OR-Tools por baixo, devolve rota.
+- `explicar_rota(rota)` → texto humano.
+
+LLM gerencia a conversa. **Otimizador faz o trabalho duro.**
+
+**Lição genérica:**
+
+Quando o problema é combinatório/numérico — LLM **não substitui** a matemática. **Compõe.**
+
+</div>
+
+</div>

@@ -33,3 +33,21 @@
 - 0:03 — 0:04 → estrutura básica
 - 0:04 — 0:06 → tokens e custos
 - 0:06 — 0:08 → régua mental
+
+---
+
+## Bloco 3 · Padrões de integração · 12min
+
+**Tempo-alvo:** 12min (2-3min por slide)
+
+**Falas-chave:**
+- "Esse é o espectro completo. A maioria das propostas que chegarem caem em algum desses 6."
+- No slide de function calling: **repetir** "o LLM não executa nada. Vocês executam."
+- No exemplo de roteirização: "quando você ouvir 'IA pra roteirizar', a resposta é 'tool use sobre OR-Tools'."
+
+**Cronometragem:**
+- 0:08 — 0:10 → espectro
+- 0:10 — 0:12 → prompt + few-shot
+- 0:12 — 0:14 → function calling
+- 0:14 — 0:16 → RAG (curto)
+- 0:16 — 0:20 → exemplo roteirização
