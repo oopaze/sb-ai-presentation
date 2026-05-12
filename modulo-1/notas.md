@@ -129,3 +129,23 @@
 - 0:42 — 0:46 → as 4 perguntas
 - 0:46 — 0:48 → sinais vermelhos
 - 0:48 — 0:50 → convite ao playbook
+
+---
+
+## Bloco 6 · Fechamento + Q&A · 10min
+
+**Tempo-alvo:** 10min (3min recap, 2min convite, 5min Q&A mínimo)
+
+**Falas-chave:**
+- No recap: "se vocês só lembrarem dessas 4 coisas, missão cumprida."
+- "Quem é dev, fica pro Módulo 2. Quem não é, leva o guia rápido e vamos conversar pelo Slack se aparecer dúvida."
+
+**Q&A — perguntas prováveis e como responder:**
+- "Mas a IA do nosso chefe é boa?" → "Depende. Aplique as 4 perguntas no caso específico."
+- "E o ChatGPT 5? Vai mudar tudo?" → "Capacidade aumenta, princípios continuam. Continua errando com confiança."
+- "Vocês usam IA na sua empresa?" → resposta honesta, exemplo concreto.
+
+**Cronometragem:**
+- 0:50 — 0:53 → recap (4 takeaways)
+- 0:53 — 0:55 → convite ao Mod 2
+- 0:55 — 1:00 → Q&A

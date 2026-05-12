@@ -790,3 +790,99 @@ Usem como apoio quando alguém propuser IA.
 Aqui é onde a Produto/gerente devem se sentir armadas.
 "Vocês não precisam dar resposta na hora. Façam as perguntas, levem a discussão pra outro momento."
 -->
+
+<!-- BLOCO 6 · Fechamento + Q&A (10min) -->
+
+---
+layout: section
+---
+
+# 5 · Recapitulando
+
+---
+layout: default
+---
+
+# O que vocês levam pra casa
+
+<div class="space-y-6 pt-4">
+
+<v-clicks>
+
+<div>
+
+**1.** IA não é uma coisa só. Tem famílias diferentes pra problemas diferentes.
+
+</div>
+
+<div>
+
+**2.** LLM prevê próxima palavra. Erra com confiança. Precisa de contexto e revisão.
+
+</div>
+
+<div>
+
+**3.** As 4 perguntas: que tipo de problema · custo do erro · alternativa sem IA · o que ela precisa saber.
+
+</div>
+
+<div>
+
+**4.** Sinais vermelhos: "aprende sozinho", "ChatGPT já faz", "vai substituir o time".
+
+</div>
+
+</v-clicks>
+
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Módulo 2 — só pros devs
+
+<div class="pt-4 opacity-70">
+Daqui pra frente: como construir essas coisas de verdade.
+</div>
+
+<div class="pt-8 grid grid-cols-3 gap-6 max-w-2xl mx-auto text-sm">
+
+<div class="border border-gray-700 rounded p-3">
+
+**Padrões de integração**
+
+prompt, function calling, RAG, agents, MCP
+
+</div>
+
+<div class="border border-gray-700 rounded p-3">
+
+**MCP na prática**
+
+modularização de tools, segurança no banco
+
+</div>
+
+<div class="border border-gray-700 rounded p-3">
+
+**Demo ao vivo**
+
+Pipeline de inspeções + SBS no Claude
+
+</div>
+
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Perguntas?
+
+<div class="pt-12 opacity-70">
+E se sobrar tempo: voltem nas slides com dúvidas específicas.
+</div>
