@@ -634,7 +634,7 @@ A demo técnica disso fica pro Módulo 2.
 
 ---
 layout: image-right
-image: ./assets/caso-c-fruits.jpg
+image: ./assets/caso-c-forms.jpg
 ---
 
 <div class="text-5xl sbs-icon pb-2"><ph-clipboard-text /></div>
