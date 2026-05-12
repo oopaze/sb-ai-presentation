@@ -445,3 +445,211 @@ Vamos ver isso nos 3 casos.
 <!--
 Ponte clara pro bloco 4. Já antecipa o critério.
 -->
+
+<!-- BLOCO 4 · Os 3 casos do Sítio Barreiras (18min) -->
+
+---
+layout: section
+---
+
+# 3 · Os 3 casos do Sítio Barreiras
+
+3 problemas reais. 3 análises.
+
+---
+layout: center
+class: text-center
+---
+
+# Pra cada caso vamos fazer 4 perguntas
+
+<div class="pt-8 text-left max-w-md mx-auto">
+
+1. Qual é o problema?
+2. Qual família de IA resolve?
+3. O que **não** é IA generativa aqui?
+4. Onde ainda precisa de humano?
+
+</div>
+
+<!--
+Esse é o esqueleto do bloco. Repetir pros 3 casos.
+Audiência vai pegar o ritmo e começar a fazer essas perguntas sozinha.
+-->
+
+---
+layout: default
+---
+
+# Caso A · Roteirização de entregas
+
+**Cenário:** o Sítio Barreiras entrega para 15 supermercados por dia. Janelas de recebimento de cada loja, restrição de jornada do motorista, combustível, prioridade de pedidos refrigerados. Hoje, alguém faz isso na mão.
+
+<div class="pt-6">
+
+**Pergunta natural:** *"E se a IA fizesse esse roteiro pra gente?"*
+
+</div>
+
+<v-click>
+
+<div class="pt-4 text-xl">
+👋 Pare. <strong>Qual família de IA?</strong>
+</div>
+
+</v-click>
+
+---
+layout: default
+---
+
+# Caso A · A análise honesta
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**Família que resolve:** otimização clássica — *Vehicle Routing Problem (VRP)*.
+
+Existe há décadas. Tem bibliotecas open-source maduras (OR-Tools, etc.). **Não é LLM.**
+
+**LLM entra como copiloto:**
+- "Adiciona a rota X com prioridade alta"
+- "Por que essa rota não passou no Y?"
+
+Interface conversacional sobre um motor clássico.
+
+</div>
+
+<div>
+
+**O que precisa de humano:**
+- Validar restrições novas que aparecem (motorista doente, cliente cancelou)
+- Decidir trade-offs (entregar todos no prazo OU economizar combustível?)
+- Lidar com exceções
+
+**Lição:** quando alguém disser "vamos usar IA pra roteirizar", a resposta certa é "vamos usar **otimização** pra roteirizar, com IA como interface."
+
+</div>
+
+</div>
+
+<!--
+Esse é o caso que mais arma o time pra discutir com o chefe.
+Repetir: "IA generativa não resolve problema combinatório. Otimização resolve."
+-->
+
+---
+layout: default
+---
+
+# Caso B · "SBS no Claude"
+
+**Cenário:** as informações do sistema estão espalhadas. Pra responder "quantos pedidos vencem essa semana?", alguém precisa abrir várias telas, exportar planilhas, etc. Toda hora alguém pergunta pro time o que daria pra ver no próprio sistema.
+
+<div class="pt-6">
+
+**Pergunta natural:** *"E se eu pudesse perguntar isso direto no Claude / ChatGPT?"*
+
+</div>
+
+<v-click>
+
+<div class="pt-4 text-xl">
+👋 Pare. <strong>Como ele teria acesso?</strong>
+</div>
+
+</v-click>
+
+---
+layout: default
+---
+
+# Caso B · A análise honesta
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**Família que resolve:** LLM + **MCP** (Model Context Protocol) — um padrão que conecta o LLM ao seu sistema.
+
+O LLM tem **tools**: lista, busca, consulta. Você controla o que ele pode ver.
+
+**Crítico — escopo seguro:**
+- Acesso **read-only** (só leitura)
+- Definido no banco, não no aplicativo
+- Logs do que foi consultado
+
+</div>
+
+<div>
+
+**O que precisa de humano:**
+- Definir o que vale a pena expor
+- Definir limites (não expor dado sensível)
+- Validar respostas antes de agir
+
+**Lição:** dá pra "conversar com o sistema" — mas o trabalho não é treinar IA, é construir as tools certas com escopo seguro.
+
+</div>
+
+</div>
+
+<div class="pt-2 text-sm opacity-70">
+A demo técnica disso fica pro Módulo 2.
+</div>
+
+---
+layout: default
+---
+
+# Caso C · Análise de inspeções
+
+**Cenário:** todo lote tem inspeção de qualidade. Os formulários têm campos estruturados (notas 0–10) e **texto livre** ("ferida na casca", "calibre irregular", "embarque atrasou"). Alguém precisa ler isso tudo pra achar padrões — hoje é manual e demora.
+
+<div class="pt-6">
+
+**Pergunta natural:** *"E se a IA agrupasse os comentários por tema pra ver o que mais aparece?"*
+
+</div>
+
+<v-click>
+
+<div class="pt-4 text-xl">
+👋 Pare. <strong>É um problema de gerar texto, ou de organizar texto?</strong>
+</div>
+
+</v-click>
+
+---
+layout: default
+---
+
+# Caso C · A análise honesta
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**Família que resolve:** pipeline com LLM — embedding + clustering + resumo.
+
+- **Embedding**: converte cada texto em uma "coordenada" matemática
+- **Clustering**: agrupa textos próximos (mesmo tema)
+- **LLM**: lê o cluster e resume
+
+Não é "perguntar pro ChatGPT" — é **um pipeline de software**.
+
+</div>
+
+<div>
+
+**O que precisa de humano:**
+- Rotular categorias finais (o LLM sugere, humano valida)
+- Decidir o que fazer com cada padrão encontrado
+- Re-treinar/re-rodar quando padrões mudarem
+
+**Lição:** muita coisa "com IA" é na verdade pipeline. O LLM é uma peça, não o sistema inteiro.
+
+</div>
+
+</div>

@@ -69,3 +69,41 @@
 - 0:16 — 0:18 → exemplos que já usam
 - 0:18 — 0:20 → a virada / Transformer
 - 0:20 — 0:22 → ponte pro bloco 4
+
+---
+
+## Bloco 4 · Os 3 casos do Sítio Barreiras · 18min
+
+**Tempo-alvo:** 18min (1min intro + 5-6min por caso)
+
+**Vibe:** este é o coração do módulo. Tom prático, conversado.
+
+**Estrutura repetida pra cada caso:**
+1. Apresenta cenário (~1min)
+2. Faz pergunta provocadora (~30s)
+3. Mostra análise (~3min)
+4. Tira dúvidas curtas (~1min)
+
+**Falas-chave por caso:**
+
+### Caso A · Roteirização
+- "IA generativa não resolve problema combinatório. Otimização resolve."
+- "ChatGPT vai te dar um roteiro plausível. Plausível não é ótimo. Em logística, plausível custa caro."
+- Citar: "Google Maps usa otimização há 20 anos. Não é hype, é matemática."
+
+### Caso B · SBS no Claude
+- "Não é treinar IA. É construir tools com escopo seguro."
+- "Read-only no banco, não no app. Camada de baixo." — esse ponto vai voltar no Mod 2.
+- "Quanto mais info você expõe, mais útil. E mais perigoso. Trade-off real."
+
+### Caso C · Análise de inspeções
+- "Muita coisa 'com IA' é pipeline com IA como peça."
+- "O LLM não substitui o auditor. Acelera ele 10x."
+- "Quem rotula é humano. IA agrupa, humano nomeia o grupo."
+
+**Cronometragem:**
+- 0:22 — 0:23 → intro
+- 0:23 — 0:28 → Caso A
+- 0:28 — 0:33 → Caso B
+- 0:33 — 0:38 → Caso C
+- 0:38 — 0:40 → fechar com "viram o padrão? toda proposta precisa dessas 4 perguntas"
