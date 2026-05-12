@@ -36,7 +36,7 @@
 
 **Conexões pra próximos blocos:**
 - Bloco 3 vai usar essa separação (tradicional vs generativa) pra mostrar a evolução.
-- Bloco 4 (3 casos) vai voltar à pergunta "qual família resolve isso?"
+- Bloco 4 (os casos) vai voltar à pergunta "qual família resolve isso?"
 
 **Cronometragem:**
 - 0:05 — 0:06 → "a confusão"
@@ -72,9 +72,9 @@
 
 ---
 
-## Bloco 4 · Os 3 casos do Sítio Barreiras · 18min
+## Bloco 4 · Os casos do Sítio Barreiras · 12min
 
-**Tempo-alvo:** 18min (1min intro + 5-6min por caso)
+**Tempo-alvo:** 12min (1min intro + 5-6min por caso)
 
 **Vibe:** este é o coração do módulo. Tom prático, conversado.
 
@@ -85,11 +85,6 @@
 4. Tira dúvidas curtas (~1min)
 
 **Falas-chave por caso:**
-
-### Caso A · Roteirização
-- "IA generativa não resolve problema combinatório. Otimização resolve."
-- "ChatGPT vai te dar um roteiro plausível. Plausível não é ótimo. Em logística, plausível custa caro."
-- Citar: "Google Maps usa otimização há 20 anos. Não é hype, é matemática."
 
 ### Caso B · SBS no Claude
 - "Não é treinar IA. É construir tools com escopo seguro."
@@ -103,10 +98,9 @@
 
 **Cronometragem:**
 - 0:22 — 0:23 → intro
-- 0:23 — 0:28 → Caso A
-- 0:28 — 0:33 → Caso B
-- 0:33 — 0:38 → Caso C
-- 0:38 — 0:40 → fechar com "viram o padrão? toda proposta precisa dessas 4 perguntas"
+- 0:23 — 0:28 → Caso B
+- 0:28 — 0:33 → Caso C
+- 0:33 — 0:34 → fechar com "viram o padrão? toda proposta precisa dessas 4 perguntas"
 
 ---
 
@@ -125,16 +119,16 @@
 - Não soar arrogante. O chefe é otimista e bem-intencionado. O critério ajuda a **dialogar**, não a vetar.
 
 **Cronometragem:**
-- 0:40 — 0:42 → recap dos 3 casos
-- 0:42 — 0:46 → as 4 perguntas
-- 0:46 — 0:48 → sinais vermelhos
-- 0:48 — 0:50 → convite ao playbook
+- 0:34 — 0:36 → recap dos casos
+- 0:36 — 0:40 → as 4 perguntas
+- 0:40 — 0:42 → sinais vermelhos
+- 0:42 — 0:44 → convite ao playbook
 
 ---
 
-## Bloco 6 · Fechamento + Q&A · 10min
+## Bloco 6 · Fechamento + Q&A · 16min
 
-**Tempo-alvo:** 10min (3min recap, 2min convite, 5min Q&A mínimo)
+**Tempo-alvo:** 16min (3min recap, 3min convite, 10min Q&A — sobra tempo após cortar Caso A)
 
 **Falas-chave:**
 - No recap: "se vocês só lembrarem dessas 4 coisas, missão cumprida."
@@ -146,6 +140,6 @@
 - "Vocês usam IA na sua empresa?" → resposta honesta, exemplo concreto.
 
 **Cronometragem:**
-- 0:50 — 0:53 → recap (4 takeaways)
-- 0:53 — 0:55 → convite ao Mod 2
-- 0:55 — 1:00 → Q&A
+- 0:44 — 0:47 → recap (4 takeaways)
+- 0:47 — 0:50 → convite ao Mod 2
+- 0:50 — 1:00 → Q&A

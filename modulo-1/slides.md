@@ -77,7 +77,7 @@ layout: default
 
 **1.** O que é IA, do jeito honesto
 **2.** História rápida — de KNN a LLMs
-**3.** Os 3 casos do Sítio Barreiras
+**3.** Os casos do Sítio Barreiras
 
 </div>
 
@@ -464,7 +464,7 @@ A pergunta certa: <strong>qual ferramenta pra qual problema?</strong>
 </div>
 
 <div class="pt-2 opacity-70">
-Vamos ver isso nos 3 casos.
+Vamos ver isso nos casos.
 </div>
 
 </v-click>
@@ -473,15 +473,15 @@ Vamos ver isso nos 3 casos.
 Ponte clara pro bloco 4. Já antecipa o critério.
 -->
 
-<!-- BLOCO 4 · Os 3 casos do Sítio Barreiras (18min) -->
+<!-- BLOCO 4 · Os casos do Sítio Barreiras (12min) -->
 
 ---
 layout: section
 ---
 
-# 3 · Os 3 casos do Sítio Barreiras
+# 3 · Os casos do Sítio Barreiras
 
-3 problemas reais. 3 análises.
+Problemas reais. Análises honestas.
 
 ---
 layout: center
@@ -500,73 +500,8 @@ class: text-center
 </div>
 
 <!--
-Esse é o esqueleto do bloco. Repetir pros 3 casos.
+Esse é o esqueleto do bloco. Repetir pros 2 casos.
 Audiência vai pegar o ritmo e começar a fazer essas perguntas sozinha.
--->
-
----
-layout: image-right
-image: ./assets/caso-a-truck.jpg
----
-
-<div class="text-5xl sbs-icon pb-2"><ph-truck /></div>
-
-# Caso A · Roteirização de entregas
-
-**Cenário:** o Sítio Barreiras entrega para 15 supermercados por dia. Janelas de recebimento de cada loja, restrição de jornada do motorista, combustível, prioridade de pedidos refrigerados. Hoje, alguém faz isso na mão.
-
-<div class="pt-6">
-
-**Pergunta natural:** *"E se a IA fizesse esse roteiro pra gente?"*
-
-</div>
-
-<v-click>
-
-<div class="pt-4 text-xl">
-👋 Pare. <strong>Qual família de IA?</strong>
-</div>
-
-</v-click>
-
----
-layout: default
----
-
-# Caso A · A análise honesta
-
-<div class="grid grid-cols-2 gap-6 pt-4">
-
-<div>
-
-**Família que resolve:** otimização clássica — *Vehicle Routing Problem (VRP)*.
-
-Existe há décadas. Tem bibliotecas open-source maduras (OR-Tools, etc.). **Não é LLM.**
-
-**LLM entra como copiloto:**
-- "Adiciona a rota X com prioridade alta"
-- "Por que essa rota não passou no Y?"
-
-Interface conversacional sobre um motor clássico.
-
-</div>
-
-<div>
-
-**O que precisa de humano:**
-- Validar restrições novas que aparecem (motorista doente, cliente cancelou)
-- Decidir trade-offs (entregar todos no prazo OU economizar combustível?)
-- Lidar com exceções
-
-**Lição:** quando alguém disser "vamos usar IA pra roteirizar", a resposta certa é "vamos usar **otimização** pra roteirizar, com IA como interface."
-
-</div>
-
-</div>
-
-<!--
-Esse é o caso que mais arma o time pra discutir com o chefe.
-Repetir: "IA generativa não resolve problema combinatório. Otimização resolve."
 -->
 
 ---
@@ -710,7 +645,7 @@ layout: center
 
 - Em cada caso, fizemos as **mesmas 4 perguntas**
 - Em cada caso, a resposta **mudou de família**
-- Em alguns casos, IA generativa **não era a melhor opção**
+- Em cada caso, a IA é **uma peça** do sistema, não o sistema inteiro
 
 </v-clicks>
 
