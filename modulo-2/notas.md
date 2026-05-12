@@ -97,3 +97,17 @@
 - 0:48 — 0:52 → demo ao vivo (4min)
 
 **Plano B:** abrir `modulo-2/assets/inspecao-pipeline-output.md` gerado previamente.
+
+---
+
+## Bloco 6 · Armadilhas + escopo · 5min
+
+**Tempo-alvo:** 5min
+
+**Falas-chave:**
+- "Eval é a coisa mais pulada e mais importante. Sem eval, vocês estão no escuro."
+- Na checklist: "leve isso pro chefe e responda junto. Não tem que ter resposta pra tudo — tem que ter a **pergunta**."
+
+**Cronometragem:**
+- 0:52 — 0:55 → armadilhas
+- 0:55 — 0:57 → checklist

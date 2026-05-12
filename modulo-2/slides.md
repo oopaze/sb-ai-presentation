@@ -809,3 +809,88 @@ Espera-se relatório com 4–6 clusters (refrigeração, calibre, ferida, etique
 DEMO. Rodar do terminal compartilhado. Mostrar tempo de execução (deve ficar abaixo de 1min).
 Se falhar: usar a saída salva em assets/inspecao-pipeline-output.md (a gerar antes da apresentação real).
 -->
+
+<!-- BLOCO 6 · Armadilhas + critério de escopo (5min) -->
+
+---
+layout: section
+---
+
+# 5 · Armadilhas e critério
+
+---
+layout: default
+---
+
+# 5 armadilhas que vão pegar você
+
+<div class="grid grid-cols-2 gap-4 pt-4 text-sm">
+
+<div class="border border-red-500 rounded p-3">
+
+### 🚩 Hallucination
+LLM inventa nomes, IDs, números. Sempre tenha validação a jusante.
+
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+### 🚩 Custo descontrolado
+Loop infinito, contexto crescente, modelo errado. Monitore tokens **desde dia 1**.
+
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+### 🚩 Falta de eval
+Você não sabe se ficou melhor sem medir. Eval set + métricas **antes** de subir pra produção.
+
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+### 🚩 Drift
+Modelos mudam (versão nova, deprecation). Pin versão, re-eval periódico.
+
+</div>
+
+<div class="border border-red-500 rounded p-3 col-span-2">
+
+### 🚩 Vazamento de PII
+Dado sensível foi parar no prompt, no log, na resposta. Sanitize antes; nunca registre prompts em produção sem máscara.
+
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# "Bota IA pra X" — sua checklist
+
+Quando o chefe propuser, **antes de responder**, percorra mentalmente:
+
+<div class="pt-4 space-y-3">
+
+<v-clicks>
+
+- [ ] É um problema de gerar ou de decidir? (família correta)
+- [ ] Já tem solução sem IA? (custo de oportunidade)
+- [ ] Qual o custo de erro? (define guard-rails)
+- [ ] Que dados ela precisa acessar? (define RAG, MCP, tools)
+- [ ] Como vou medir se funciona? (define eval)
+- [ ] Quanto vai custar/mês? (define modelo + arquitetura)
+- [ ] Quem revisa as respostas? (define humano-in-the-loop)
+
+</v-clicks>
+
+</div>
+
+<v-click>
+
+<div class="pt-6 text-center opacity-70">
+Não precisa responder TUDO antes de começar. Mas tem que <strong>saber a pergunta</strong>.
+</div>
+
+</v-click>
