@@ -367,14 +367,13 @@ Cada um treinado pra <strong>UMA</strong> coisa. Mudou o problema → treina de 
 </div>
 
 ---
-layout: default
+layout: image-right
+image: ./assets/slide-12-apps.jpg
 ---
 
 # Exemplos que você usa há anos
 
-<div class="grid grid-cols-2 gap-6 pt-4">
-
-<div>
+<div class="space-y-3 pt-2 text-sm">
 
 **iFood** — match entregador ↔ cliente
 *(ML, não LLM)*
@@ -385,21 +384,14 @@ layout: default
 **Banco** — antifraude
 *(ML, não LLM)*
 
-</div>
-
-<div>
-
 **Google Maps** — rota ótima
 *(otimização + ML, não LLM)*
 
-**Google Tradutor antigo** — ML estatístico
-**Google Tradutor hoje** — Transformer 👈
+**Google Tradutor** — antes ML estatístico, hoje Transformer 👈
 
 </div>
 
-</div>
-
-<div class="pt-8 text-center text-xl">
+<div class="pt-4 text-center text-lg">
 <strong>Tudo isso é IA. Quase nada é ChatGPT.</strong>
 </div>
 
@@ -409,42 +401,35 @@ Citar especificamente: "vocês usam IA todo dia há anos sem perceber."
 -->
 
 ---
-layout: center
+layout: image-right
+image: ./assets/slide-13-transformer.jpg
 ---
 
 # A virada — 2017
 
 ## Transformers e LLMs
 
-<div class="pt-4 grid grid-cols-2 gap-8">
-
-<div>
+<div class="pt-3 text-sm">
 
 **Antes:**
 - Um modelo, uma tarefa
-- Treina com dataset específico
+- Dataset específico
 - Não generaliza
-
-</div>
-
-<div>
 
 **Depois:**
 - Um modelo, **várias** capacidades
-- Treina com texto da internet inteira
-- Generaliza com "few-shot" — basta dar exemplos
+- Texto da internet inteira
+- Generaliza com "few-shot"
 
 </div>
 
-</div>
-
-<div class="pt-8 text-center opacity-70">
+<div class="pt-4 opacity-70 text-sm">
 ChatGPT, Claude, Gemini, Copilot — todos descendentes do Transformer.
 </div>
 
 ---
-layout: center
-class: text-center
+layout: image-right
+image: ./assets/slide-14-team.jpg
 ---
 
 # Por que isso importa pro Sítio Barreiras
