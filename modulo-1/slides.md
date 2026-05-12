@@ -1,5 +1,6 @@
 ---
 theme: seriph
+colorSchema: light
 title: "IA na Prática — Módulo 1"
 info: |
   Módulo 1 — Núcleo de Gestão
@@ -11,14 +12,28 @@ drawings:
   persist: false
 transition: slide-left
 mdc: true
+layout: cover
+background: ./assets/hero-leaves.jpg
 ---
+
+<div class="absolute inset-0 bg-gradient-to-b from-white/85 via-white/70 to-white/95"></div>
+
+<div class="relative">
+
+<div class="flex justify-center gap-3 text-3xl opacity-80 pb-4" style="color: var(--sbs-green-700)">
+  <ph-leaf />
+  <ph-leaf />
+  <ph-leaf />
+</div>
 
 # IA na Prática
 
 Módulo 1 · Núcleo de Gestão
 
-<div class="pt-8 opacity-70">
-Sítio Barreiras
+<div class="pt-8">
+  <span class="sbs-chip">Sítio Barreiras</span>
+</div>
+
 </div>
 
 <!--
@@ -123,6 +138,8 @@ layout: two-cols
 
 # Duas famílias grandes
 
+<div class="text-5xl pb-2 sbs-icon"><ph-database /></div>
+
 ## IA tradicional
 
 - Treinada pra **uma tarefa específica**
@@ -133,6 +150,8 @@ layout: two-cols
 **Está em produção há décadas.**
 
 ::right::
+
+<div class="text-5xl pb-2 sbs-icon"><ph-sparkle /></div>
 
 ## IA generativa (LLMs)
 
@@ -241,6 +260,8 @@ layout: default
 
 <div>
 
+<div class="text-4xl sbs-icon pb-1"><ph-gear /></div>
+
 ### Anos 70–80
 
 **Sistemas especialistas**
@@ -250,6 +271,8 @@ Regras "se isso, então aquilo" escritas à mão.
 </div>
 
 <div>
+
+<div class="text-4xl sbs-icon pb-1"><ph-chart-line-up /></div>
 
 ### Anos 90–2000
 
@@ -261,6 +284,8 @@ Computador aprende padrões a partir de dados.
 
 <div>
 
+<div class="text-4xl sbs-icon pb-1"><ph-brain /></div>
+
 ### 2010s
 
 **Deep learning**
@@ -270,6 +295,8 @@ Redes neurais grandes — visão, voz, tradução.
 </div>
 
 <div>
+
+<div class="text-4xl sbs-icon pb-1"><ph-sparkle /></div>
 
 ### 2020s
 
@@ -481,6 +508,8 @@ Audiência vai pegar o ritmo e começar a fazer essas perguntas sozinha.
 layout: default
 ---
 
+<div class="text-5xl sbs-icon pb-2"><ph-truck /></div>
+
 # Caso A · Roteirização de entregas
 
 **Cenário:** o Sítio Barreiras entrega para 15 supermercados por dia. Janelas de recebimento de cada loja, restrição de jornada do motorista, combustível, prioridade de pedidos refrigerados. Hoje, alguém faz isso na mão.
@@ -543,6 +572,8 @@ Repetir: "IA generativa não resolve problema combinatório. Otimização resolv
 layout: default
 ---
 
+<div class="text-5xl sbs-icon pb-2"><ph-chat-circle-text /></div>
+
 # Caso B · "SBS no Claude"
 
 **Cenário:** as informações do sistema estão espalhadas. Pra responder "quantos pedidos vencem essa semana?", alguém precisa abrir várias telas, exportar planilhas, etc. Toda hora alguém pergunta pro time o que daria pra ver no próprio sistema.
@@ -602,6 +633,8 @@ A demo técnica disso fica pro Módulo 2.
 ---
 layout: default
 ---
+
+<div class="text-5xl sbs-icon pb-2"><ph-clipboard-text /></div>
 
 # Caso C · Análise de inspeções
 
@@ -739,24 +772,40 @@ layout: default
 
 # Sinais vermelhos
 
-<div class="grid grid-cols-2 gap-6 pt-4">
+<div class="grid grid-cols-2 gap-4 pt-4">
 
-<div>
+<div class="border border-red-500 rounded p-3">
 
-🚩 **"A IA vai aprender sozinha o nosso negócio"**
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**"A IA vai aprender sozinha o nosso negócio"**
+
 *Não vai. Ela precisa que vocês ensinem.*
 
-🚩 **"Vamos botar IA pra ler tudo do sistema"**
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**"Vamos botar IA pra ler tudo do sistema"**
+
 *Sem escopo definido, é problema, não solução.*
 
 </div>
 
-<div>
+<div class="border border-red-500 rounded p-3">
 
-🚩 **"O ChatGPT já faz isso"**
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**"O ChatGPT já faz isso"**
+
 *Faz num exemplo. Em produção é outra história.*
 
-🚩 **"IA vai substituir a equipe que faz X"**
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**"IA vai substituir a equipe que faz X"**
+
 *Quase nunca. Costuma acelerar, não substituir.*
 
 </div>
@@ -805,32 +854,44 @@ layout: default
 
 # O que vocês levam pra casa
 
-<div class="space-y-6 pt-4">
+<div class="space-y-5 pt-4">
 
 <v-clicks>
 
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
 <div>
 
 **1.** IA não é uma coisa só. Tem famílias diferentes pra problemas diferentes.
 
 </div>
+</div>
 
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
 <div>
 
 **2.** LLM prevê próxima palavra. Erra com confiança. Precisa de contexto e revisão.
 
 </div>
+</div>
 
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
 <div>
 
 **3.** As 4 perguntas: que tipo de problema · custo do erro · alternativa sem IA · o que ela precisa saber.
 
 </div>
+</div>
 
+<div class="flex items-start gap-3">
+<ph-check-circle class="text-2xl sbs-icon flex-shrink-0 mt-1" />
 <div>
 
 **4.** Sinais vermelhos: "aprende sozinho", "ChatGPT já faz", "vai substituir o time".
 
+</div>
 </div>
 
 </v-clicks>
