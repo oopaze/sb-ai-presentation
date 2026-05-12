@@ -653,3 +653,140 @@ Não é "perguntar pro ChatGPT" — é **um pipeline de software**.
 </div>
 
 </div>
+
+<!-- BLOCO 5 · Quando IA é/não é a ferramenta certa (10min) -->
+
+---
+layout: section
+---
+
+# 4 · Quando IA é (e não é) a ferramenta certa
+
+O critério prático.
+
+---
+layout: center
+---
+
+# Vocês viram o padrão?
+
+<v-clicks>
+
+- Em cada caso, fizemos as **mesmas 4 perguntas**
+- Em cada caso, a resposta **mudou de família**
+- Em alguns casos, IA generativa **não era a melhor opção**
+
+</v-clicks>
+
+<v-click>
+
+<div class="pt-12 text-xl text-center">
+Esse é o critério que vocês podem aplicar em qualquer proposta.
+</div>
+
+</v-click>
+
+---
+layout: default
+---
+
+# As 4 perguntas-chave
+
+<div class="space-y-6 pt-4">
+
+<div>
+
+### 1. O problema é **gerar texto/código** ou **decidir/otimizar/classificar**?
+
+*Gerar → LLM serve. Decidir → talvez ML clássico ou otimização.*
+
+</div>
+
+<div>
+
+### 2. O custo de erro é alto?
+
+*Se sim — IA generativa precisa de revisão humana. Pode ainda valer a pena, mas com guard-rails.*
+
+</div>
+
+<div>
+
+### 3. A solução já existe sem IA?
+
+*Frequentemente sim — sistema de busca, planilha, regra de negócio. Comparar antes de assumir IA.*
+
+</div>
+
+<div>
+
+### 4. O que ela vai precisar **saber** pra resolver?
+
+*Se precisa de dados específicos seus → IA "pura" não basta. Vai precisar de RAG, MCP, ou pipeline.*
+
+</div>
+
+</div>
+
+<!--
+Pausa LONGA nesse slide. Esse é o entregável principal.
+Cada um na sala vai querer fotografar.
+-->
+
+---
+layout: default
+---
+
+# Sinais vermelhos
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+🚩 **"A IA vai aprender sozinha o nosso negócio"**
+*Não vai. Ela precisa que vocês ensinem.*
+
+🚩 **"Vamos botar IA pra ler tudo do sistema"**
+*Sem escopo definido, é problema, não solução.*
+
+</div>
+
+<div>
+
+🚩 **"O ChatGPT já faz isso"**
+*Faz num exemplo. Em produção é outra história.*
+
+🚩 **"IA vai substituir a equipe que faz X"**
+*Quase nunca. Costuma acelerar, não substituir.*
+
+</div>
+
+</div>
+
+<div class="pt-6 text-center opacity-70">
+Quando ouvir essas frases — façam as 4 perguntas.
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Tem um guia rápido no repositório
+
+<div class="pt-4 text-xl">
+<code>playbook/guia-rapido-de-avaliacao.md</code>
+</div>
+
+<div class="pt-4 opacity-70">
+1 página. As 4 perguntas, os sinais vermelhos, exemplos.
+</div>
+
+<div class="pt-12 text-xl">
+Usem como apoio quando alguém propuser IA.
+</div>
+
+<!--
+Aqui é onde a Produto/gerente devem se sentir armadas.
+"Vocês não precisam dar resposta na hora. Façam as perguntas, levem a discussão pra outro momento."
+-->

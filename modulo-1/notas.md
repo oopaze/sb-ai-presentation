@@ -107,3 +107,25 @@
 - 0:28 — 0:33 → Caso B
 - 0:33 — 0:38 → Caso C
 - 0:38 — 0:40 → fechar com "viram o padrão? toda proposta precisa dessas 4 perguntas"
+
+---
+
+## Bloco 5 · Quando IA é/não é a ferramenta certa · 10min
+
+**Tempo-alvo:** 10min
+
+**Vibe:** este é o entregável principal. Sou explicito: "isso aqui vocês vão usar."
+
+**Falas-chave:**
+- "Não precisam de resposta na hora. Façam as 4 perguntas. Leve a discussão pra depois."
+- Citar exemplos reais da sala se aparecer ("o que o chefe pediu na reunião X é o caso Y").
+- "Sinais vermelhos não são proibições. São pedidos de aprofundamento."
+
+**Cuidados:**
+- Não soar arrogante. O chefe é otimista e bem-intencionado. O critério ajuda a **dialogar**, não a vetar.
+
+**Cronometragem:**
+- 0:40 — 0:42 → recap dos 3 casos
+- 0:42 — 0:46 → as 4 perguntas
+- 0:46 — 0:48 → sinais vermelhos
+- 0:48 — 0:50 → convite ao playbook
