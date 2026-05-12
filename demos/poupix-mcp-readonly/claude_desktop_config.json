@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "poupix-readonly": {
+      "command": "/Users/josepedrodasilvagomes/Projects/personal/sbs-ai-presentation/demos/poupix-mcp-readonly/.venv/bin/python",
+      "args": [
+        "/Users/josepedrodasilvagomes/Projects/personal/sbs-ai-presentation/demos/poupix-mcp-readonly/server.py"
+      ],
+      "env": {
+        "POUPIX_DB_READONLY_URL": "postgresql://mcp_readonly:mcp_readonly_pw@localhost:55432/poupix",
+        "POUPIX_DB_ADMIN_URL": "postgresql://poupix_admin:poupix_admin_pw@localhost:55432/poupix",
+        "OPENAI_API_KEY": "sk-..."
+      }
+    }
+  }
+}
