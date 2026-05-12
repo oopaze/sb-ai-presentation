@@ -1,0 +1,128 @@
+/* Sítio Barreiras green-leaf theme overrides
+ * Auto-importado pelo Slidev quando vive em modulo-1/style.css
+ */
+
+:root {
+  /* Paleta — folha verde + tons cremes */
+  --sbs-green-900: #14532d;
+  --sbs-green-800: #166534;
+  --sbs-green-700: #15803d;
+  --sbs-green-600: #16a34a;
+  --sbs-green-500: #22c55e;
+  --sbs-green-100: #dcfce7;
+  --sbs-green-50:  #f0fdf4;
+
+  --sbs-amber-700: #b45309;
+  --sbs-amber-600: #d97706;
+  --sbs-amber-400: #facc15; /* banana */
+
+  --sbs-cream: #fafaf9;
+  --sbs-paper: #ffffff;
+  --sbs-ink:   #1c1917;
+  --sbs-mute:  #57534e;
+
+  /* Override Slidev theme tokens */
+  --slidev-theme-primary: var(--sbs-green-700);
+}
+
+/* Base — fundo creme, texto escuro */
+html.light .slidev-layout,
+html .slidev-layout {
+  background-color: var(--sbs-cream);
+  color: var(--sbs-ink);
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3 {
+  color: var(--sbs-green-900);
+  font-weight: 700;
+}
+
+.slidev-layout strong {
+  color: var(--sbs-green-800);
+}
+
+.slidev-layout em,
+.slidev-layout i {
+  color: var(--sbs-mute);
+}
+
+/* Section layout — banner verde com texto branco */
+.slidev-layout.section {
+  background: linear-gradient(135deg, var(--sbs-green-700) 0%, var(--sbs-green-900) 100%);
+  color: #ffffff;
+}
+.slidev-layout.section h1,
+.slidev-layout.section h2,
+.slidev-layout.section h3 {
+  color: #ffffff;
+}
+
+/* Code inline — fundo verde clarinho */
+.slidev-layout :not(pre) > code {
+  background-color: var(--sbs-green-100);
+  color: var(--sbs-green-900);
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.92em;
+}
+
+/* Caixas com border-gray-700 (criamos várias dessas) — convertem pra contorno suave */
+.slidev-layout .border-gray-700 {
+  border-color: #e7e5e4 !important;
+  background-color: var(--sbs-paper);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+/* Caixas vermelhas (sinais vermelhos / armadilhas) — vermelho mais suave em tom papel */
+.slidev-layout .border-red-500 {
+  border-color: #fca5a5 !important;
+  background-color: #fef2f2 !important;
+  color: #991b1b;
+}
+.slidev-layout .border-red-500 h3,
+.slidev-layout .border-red-500 strong {
+  color: #991b1b;
+}
+
+/* Highlight de "vai dar errado" continua vermelho mas controlado */
+.slidev-layout .text-red-400 {
+  color: #b91c1c !important;
+}
+
+/* Opacidades em texto escuro */
+.slidev-layout .opacity-70 { opacity: 0.78; color: var(--sbs-mute); }
+.slidev-layout .opacity-60 { opacity: 0.72; color: var(--sbs-mute); }
+.slidev-layout .opacity-50 { opacity: 0.6; color: var(--sbs-mute); }
+
+/* v-clicks com fade verde sutil quando ativos */
+.slidev-vclick-target { transition: all 0.25s ease; }
+
+/* Ícones — espaçamento padrão */
+.sbs-icon {
+  color: var(--sbs-green-700);
+  vertical-align: -0.18em;
+}
+
+/* Mini chip pra "famílias", "casos" etc */
+.sbs-chip {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+  background: var(--sbs-green-100);
+  color: var(--sbs-green-900);
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+/* Banana accent — usado em destaques pontuais */
+.sbs-accent {
+  color: var(--sbs-amber-600);
+}
+
+/* Cover: sutil borda verde inferior pra dar character */
+.slidev-layout.cover,
+.slidev-layout.intro {
+  background: linear-gradient(180deg, var(--sbs-paper) 0%, var(--sbs-green-50) 100%);
+}
