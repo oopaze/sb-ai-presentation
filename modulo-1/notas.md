@@ -44,3 +44,28 @@
 - 0:08 — 0:10 → o que é um LLM (slide mais denso, ir devagar)
 - 0:10 — 0:11 → por que parece inteligente
 - 0:11 — 0:12 → ponte pro próximo bloco
+
+---
+
+## Bloco 3 · História rápida · 10min
+
+**Tempo-alvo:** 10min (2min por slide, com flexibilidade)
+
+**Vibe:** narrativo, sem virar aula de faculdade. Citar nomes mas não explicar mecânica.
+
+**Falas-chave:**
+- "Cada era resolveu problema que a anterior não conseguia."
+- Na slide dos 4 nomes do ML clássico: **não detalhar como cada um funciona**. Só citar e dar exemplo.
+- "Tudo isso é IA. Quase nada é ChatGPT." — frase de ouro, pausar pra ressoar.
+- Citar 2017 (paper "Attention is all you need") como marco — não precisa explicar.
+
+**Cuidados:**
+- A Produto pode se perder se eu detalhar KNN/CNN. **Não detalhar.** Pular pros exemplos.
+- Devs juniors podem ficar entediados — manter ritmo.
+
+**Cronometragem:**
+- 0:12 — 0:14 → linha do tempo
+- 0:14 — 0:16 → 4 nomes do ML clássico
+- 0:16 — 0:18 → exemplos que já usam
+- 0:18 — 0:20 → a virada / Transformer
+- 0:20 — 0:22 → ponte pro bloco 4

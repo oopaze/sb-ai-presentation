@@ -220,3 +220,228 @@ A gente chama de <strong>alucinação</strong>. Vamos falar mais sobre isso no b
 <!--
 Plantar a semente: "ele erra com confiança" — vai ser citado várias vezes nos blocos seguintes.
 -->
+
+<!-- BLOCO 3 · História rápida — de KNN a LLMs (10min) -->
+
+---
+layout: section
+---
+
+# 2 · História rápida
+
+De KNN a LLMs
+
+---
+layout: default
+---
+
+# Linha do tempo grosseira
+
+<div class="grid grid-cols-4 gap-4 pt-8 text-center">
+
+<div>
+
+### Anos 70–80
+
+**Sistemas especialistas**
+
+Regras "se isso, então aquilo" escritas à mão.
+
+</div>
+
+<div>
+
+### Anos 90–2000
+
+**ML clássico**
+
+Computador aprende padrões a partir de dados.
+
+</div>
+
+<div>
+
+### 2010s
+
+**Deep learning**
+
+Redes neurais grandes — visão, voz, tradução.
+
+</div>
+
+<div>
+
+### 2020s
+
+**LLMs**
+
+Um modelo, várias capacidades.
+
+</div>
+
+</div>
+
+<div class="pt-12 opacity-70 text-center">
+Cada era resolveu problemas que a anterior não conseguia.
+</div>
+
+---
+layout: default
+---
+
+# A era do ML clássico — 4 nomes pra guardar
+
+<div class="grid grid-cols-2 gap-6 pt-4 text-sm">
+
+<div class="border border-gray-700 p-4 rounded">
+
+### Regressão
+
+Prever número (preço, demanda, peso) a partir de variáveis.
+
+*"Quanto eu vou vender no próximo trimestre?"*
+
+</div>
+
+<div class="border border-gray-700 p-4 rounded">
+
+### KNN
+
+Classificar olhando os vizinhos mais parecidos.
+
+*"Esse cliente se parece mais com 'fiel' ou 'inadimplente'?"*
+
+</div>
+
+<div class="border border-gray-700 p-4 rounded">
+
+### Árvore de decisão
+
+Sequência de perguntas até chegar a uma conclusão.
+
+*"Aprovar crédito? Idade > X? Renda > Y? Histórico…"*
+
+</div>
+
+<div class="border border-gray-700 p-4 rounded">
+
+### Redes neurais (CNN, RNN)
+
+Reconhecer padrões em imagem (CNN) ou sequência (RNN).
+
+*Reconhecer rosto, ler placa, transcrever áudio.*
+
+</div>
+
+</div>
+
+<div class="pt-6 opacity-70 text-center text-sm">
+Cada um treinado pra <strong>UMA</strong> coisa. Mudou o problema → treina de novo.
+</div>
+
+---
+layout: default
+---
+
+# Exemplos que você usa há anos
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**iFood** — match entregador ↔ cliente
+*(ML, não LLM)*
+
+**Netflix / Spotify** — recomendação
+*(ML, não LLM)*
+
+**Banco** — antifraude
+*(ML, não LLM)*
+
+</div>
+
+<div>
+
+**Google Maps** — rota ótima
+*(otimização + ML, não LLM)*
+
+**Google Tradutor antigo** — ML estatístico
+**Google Tradutor hoje** — Transformer 👈
+
+</div>
+
+</div>
+
+<div class="pt-8 text-center text-xl">
+<strong>Tudo isso é IA. Quase nada é ChatGPT.</strong>
+</div>
+
+<!--
+Esse slide é IMPORTANTE pra desfazer a confusão "IA = ChatGPT".
+Citar especificamente: "vocês usam IA todo dia há anos sem perceber."
+-->
+
+---
+layout: center
+---
+
+# A virada — 2017
+
+## Transformers e LLMs
+
+<div class="pt-4 grid grid-cols-2 gap-8">
+
+<div>
+
+**Antes:**
+- Um modelo, uma tarefa
+- Treina com dataset específico
+- Não generaliza
+
+</div>
+
+<div>
+
+**Depois:**
+- Um modelo, **várias** capacidades
+- Treina com texto da internet inteira
+- Generaliza com "few-shot" — basta dar exemplos
+
+</div>
+
+</div>
+
+<div class="pt-8 text-center opacity-70">
+ChatGPT, Claude, Gemini, Copilot — todos descendentes do Transformer.
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Por que isso importa pro Sítio Barreiras
+
+<v-clicks>
+
+- Algumas coisas que vocês precisam **já tinham solução** com ML clássico
+- Outras coisas só agora ficaram viáveis com LLMs
+- Algumas **continuam sem solução boa**, e IA não vai resolver
+
+</v-clicks>
+
+<v-click>
+
+<div class="pt-12 text-xl">
+A pergunta certa: <strong>qual ferramenta pra qual problema?</strong>
+</div>
+
+<div class="pt-2 opacity-70">
+Vamos ver isso nos 3 casos.
+</div>
+
+</v-click>
+
+<!--
+Ponte clara pro bloco 4. Já antecipa o critério.
+-->
