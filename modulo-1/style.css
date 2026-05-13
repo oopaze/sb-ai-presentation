@@ -121,6 +121,22 @@ html .slidev-layout {
   color: var(--sbs-amber-600);
 }
 
+/* Agenda — número em chip verde redondo */
+.agenda-num {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  background: var(--sbs-green-100);
+  color: var(--sbs-green-900);
+  border-radius: 9999px;
+  border: 2px solid var(--sbs-green-600);
+}
+
 /* Cover: sutil borda verde inferior pra dar character */
 .slidev-layout.cover,
 .slidev-layout.intro {

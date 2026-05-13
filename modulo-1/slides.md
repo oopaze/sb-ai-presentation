@@ -65,26 +65,36 @@ layout: default
 
 # O que vamos ver
 
-<div class="grid grid-cols-2 gap-4 pt-4">
+<div class="space-y-3 pt-4 max-w-xl mx-auto text-left">
 
-<div>
+<div class="flex items-center gap-4">
+  <div class="agenda-num">1</div>
+  <div class="text-lg">O que é IA, do jeito honesto</div>
+</div>
 
-**1.** O que é IA, do jeito honesto
-**2.** História rápida — de KNN a LLMs
-**3.** Os casos do Sítio Barreiras
+<div class="flex items-center gap-4">
+  <div class="agenda-num">2</div>
+  <div class="text-lg">História rápida — de KNN a LLMs</div>
+</div>
+
+<div class="flex items-center gap-4">
+  <div class="agenda-num">3</div>
+  <div class="text-lg">Os casos do Sítio Barreiras</div>
+</div>
+
+<div class="flex items-center gap-4">
+  <div class="agenda-num">4</div>
+  <div class="text-lg">Quando IA é (e não é) a ferramenta certa</div>
+</div>
+
+<div class="flex items-center gap-4">
+  <div class="agenda-num">5</div>
+  <div class="text-lg">Recapitulando + perguntas</div>
+</div>
 
 </div>
 
-<div>
-
-**4.** Quando IA é (e não é) a ferramenta certa
-**5.** Recapitulando + perguntas
-
-</div>
-
-</div>
-
-<div class="pt-8 opacity-60">
+<div class="pt-8 text-center opacity-60 text-sm">
 Demo técnica e fundo de arquitetura ficam pro Módulo 2 — só engenharia.
 </div>
 
