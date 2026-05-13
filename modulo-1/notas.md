@@ -104,9 +104,9 @@
 
 ---
 
-## Bloco 5 · Quando IA é/não é a ferramenta certa · 10min
+## Bloco 5 · Quando IA é/não é a ferramenta certa · 13min
 
-**Tempo-alvo:** 10min
+**Tempo-alvo:** 13min
 
 **Vibe:** este é o entregável principal. Sou explicito: "isso aqui vocês vão usar."
 
@@ -115,14 +115,25 @@
 - Citar exemplos reais da sala se aparecer ("o que o chefe pediu na reunião X é o caso Y").
 - "Sinais vermelhos não são proibições. São pedidos de aprofundamento."
 
+**No slide de não-determinismo:**
+- "Você não TESTA um LLM. Você AVALIA."
+- Pausa pra explicar que temperatura é o knob da "criatividade".
+- "Hoje funciona, amanhã pode falhar com input parecido. Sem revisão humana, não suba pra produção."
+
+**No slide "brilha vs não brilha":**
+- Frase-mãe: "Quando 'razoavelmente certo' basta — IA. Quando 'exatamente certo' é necessário — outra ferramenta."
+- Exemplo concreto pra plateia: "calcular folha de pagamento → não é IA. Resumir reunião → IA brilha."
+
 **Cuidados:**
 - Não soar arrogante. O chefe é otimista e bem-intencionado. O critério ajuda a **dialogar**, não a vetar.
 
 **Cronometragem:**
-- 0:34 — 0:36 → recap dos casos
-- 0:36 — 0:40 → as 4 perguntas
-- 0:40 — 0:42 → sinais vermelhos
-- 0:42 — 0:44 → convite ao playbook
+- 0:34 — 0:35 → recap dos casos
+- 0:35 — 0:38 → IA é não-determinista
+- 0:38 — 0:41 → onde brilha vs onde não brilha
+- 0:41 — 0:44 → as 4 perguntas
+- 0:44 — 0:46 → sinais vermelhos
+- 0:46 — 0:47 → convite ao playbook
 
 ---
 
@@ -148,12 +159,12 @@
 - "Colo uma tabela bagunçada e peço pra estruturar"
 
 **Cronometragem:**
-- 0:44 — 0:45 → intro / mudança de lente
-- 0:45 — 0:48 → como uma conversa funciona
-- 0:48 — 0:51 → ferramentas do ChatGPT
-- 0:51 — 0:54 → tipos de tarefa
-- 0:54 — 0:56 → como pedir bem
-- 0:56 — 0:57 → o que nunca fazer
+- 0:47 — 0:48 → intro / mudança de lente
+- 0:48 — 0:51 → como uma conversa funciona
+- 0:51 — 0:54 → ferramentas do ChatGPT
+- 0:54 — 0:57 → tipos de tarefa
+- 0:57 — 0:59 → como pedir bem
+- 0:59 — 1:00 → o que nunca fazer
 
 ---
 
@@ -171,6 +182,6 @@
 - "Vocês usam IA na sua empresa?" → resposta honesta, exemplo concreto.
 
 **Cronometragem:**
-- 0:57 — 1:00 → recap (4 takeaways)
-- 1:00 — 1:02 → convite ao Mod 2
-- 1:02 — 1:07 → Q&A
+- 1:00 — 1:03 → recap (4 takeaways)
+- 1:03 — 1:05 → convite ao Mod 2
+- 1:05 — 1:10 → Q&A

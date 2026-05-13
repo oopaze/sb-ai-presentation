@@ -619,7 +619,7 @@ Não é "perguntar pro ChatGPT" — é **um pipeline de software**.
 
 </div>
 
-<!-- BLOCO 5 · Quando IA é/não é a ferramenta certa (10min) -->
+<!-- BLOCO 5 · Quando IA é/não é a ferramenta certa (13min) -->
 
 ---
 layout: section
@@ -650,6 +650,109 @@ Esse é o critério que vocês podem aplicar em qualquer proposta.
 </div>
 
 </v-click>
+
+---
+layout: default
+---
+
+# Antes do critério: IA é **não-determinista**
+
+<div class="grid grid-cols-3 gap-3 pt-4 text-sm">
+
+<div class="border border-gray-700 p-3 rounded">
+
+**Pergunta** (mesma):
+*"Resuma em 1 frase: A reunião decidiu adiar o lançamento por 2 semanas."*
+
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+
+**Resposta 1:**
+*"Lançamento foi adiado em 2 semanas pela reunião."*
+
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+
+**Resposta 2:**
+*"A reunião decidiu postergar o lançamento por duas semanas."*
+
+</div>
+
+</div>
+
+<div class="pt-6 grid grid-cols-2 gap-6">
+
+<div>
+
+**Não é bug. É feature.**
+
+LLM amostra a próxima palavra com probabilidade. Há um parâmetro chamado **temperatura**:
+- Baixa → respostas mais consistentes
+- Alta → respostas mais criativas
+
+</div>
+
+<div>
+
+**Mas tem consequência:**
+
+- Você **não pode "testar"** como software tradicional
+- Hoje funciona, amanhã pode falhar com input parecido
+- Precisa de **eval** (avaliar em vários casos, medir taxas de erro)
+- **Humano na revisão final** se a saída importa
+
+</div>
+
+</div>
+
+<!--
+Frase: "Você não testa LLM. Você AVALIA."
+Repetir o ponto da temperatura — explica por que ele "varia" sem ser quebrado.
+-->
+
+---
+layout: default
+---
+
+# Onde IA brilha vs onde NÃO brilha
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div class="border-2 border-green-600 p-4 rounded" style="background: var(--sbs-green-50)">
+
+### <ph-check-circle class="inline align-middle" style="color: var(--sbs-green-700)" /> Brilha
+
+- **Resumir** texto longo
+- **Reescrever** com outro tom
+- **Traduzir** e adaptar
+- **Categorizar** com nuance ("este feedback é positivo, negativo, neutro?")
+- **Extrair info** estruturada de texto livre
+- **Brainstorm** de opções
+- **Explicar** algo de forma simplificada
+
+</div>
+
+<div class="border-2 border-red-500 p-4 rounded" style="background: #fef2f2">
+
+### <ph-warning-octagon class="inline align-middle" style="color: #dc2626" /> NÃO brilha
+
+- **Calcular** soma exata ou estatística
+- **Ordenar** uma lista por critério exato
+- **Otimizar** (qual rota, qual escala)
+- **Buscar valor exato** em uma base
+- **Operações que precisam ser reproduzíveis** (compliance, finanças)
+- **Decisões irreversíveis** sem revisão
+
+</div>
+
+</div>
+
+<div class="pt-6 text-center text-xl">
+Quando **"razoavelmente certo" basta** → IA.
+Quando **"exatamente certo" é necessário** → outra ferramenta.
+</div>
 
 ---
 layout: default
