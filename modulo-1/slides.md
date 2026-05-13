@@ -5,7 +5,7 @@ title: "IA na Prática — Módulo 1"
 info: |
   Módulo 1 — Núcleo de Gestão
   Sítio Barreiras · Apresentação interna sobre IA
-class: text-center
+class: text-center cover-sbs-hero
 highlighter: shiki
 lineNumbers: false
 drawings:
@@ -15,10 +15,6 @@ mdc: true
 layout: cover
 background: ./assets/hero-cover.jpg
 ---
-
-<div class="absolute inset-0 bg-gradient-to-b from-white/70 via-white/40 to-white/90"></div>
-
-<div class="relative">
 
 <div class="flex justify-center gap-3 text-3xl pb-4" style="color: var(--sbs-green-800)">
   <ph-leaf />
@@ -32,8 +28,6 @@ Módulo 1 · Núcleo de Gestão
 
 <div class="pt-8">
   <span class="sbs-chip">Sítio Barreiras</span>
-</div>
-
 </div>
 
 <!--
