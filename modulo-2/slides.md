@@ -99,13 +99,168 @@ Hoje: <strong>como construir</strong>.
 
 </v-click>
 
-<!-- BLOCO 2 · Anatomia de uma chamada LLM (5min) -->
+<!-- BLOCO 2 · Os casos do Sítio Barreiras (10min) -->
 
 ---
 layout: section
 ---
 
-# 1 · Anatomia de uma chamada LLM
+# 1 · Os casos do Sítio Barreiras
+
+Os problemas que vamos arquitetar.
+
+---
+layout: center
+class: text-center
+---
+
+# Pra cada caso, 4 perguntas
+
+<div class="pt-8 text-left max-w-md mx-auto">
+
+1. Qual é o problema?
+2. Qual família de IA resolve?
+3. O que **não** é IA generativa aqui?
+4. Onde ainda precisa de humano?
+
+</div>
+
+<!--
+Esses 2 casos vão amarrar os blocos seguintes: B → MCP, C → Demo.
+-->
+
+---
+layout: image-right
+image: ./assets/caso-b-dashboard.jpg
+---
+
+<div class="text-5xl sbs-icon pb-2"><ph-chat-circle-text /></div>
+
+# Caso B · "SBS no Claude"
+
+**Cenário:** as informações do sistema estão espalhadas. Pra responder "quantos pedidos vencem essa semana?", alguém precisa abrir várias telas, exportar planilhas, etc.
+
+<div class="pt-6">
+
+**Pergunta natural:** *"E se eu pudesse perguntar isso direto no Claude / ChatGPT?"*
+
+</div>
+
+<v-click>
+
+<div class="pt-4 text-xl">
+👋 <strong>Como ele teria acesso?</strong>
+</div>
+
+</v-click>
+
+---
+layout: default
+---
+
+# Caso B · A análise honesta
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**Família que resolve:** LLM + **MCP** (Model Context Protocol) — um padrão que conecta o LLM ao seu sistema.
+
+O LLM tem **tools**: lista, busca, consulta. Você controla o que ele pode ver.
+
+**Crítico — escopo seguro:**
+- Acesso **read-only** (só leitura)
+- Definido **no banco**, não no aplicativo
+- Logs do que foi consultado
+
+</div>
+
+<div>
+
+**O que precisa de humano:**
+- Definir o que vale a pena expor
+- Definir limites (não expor dado sensível)
+- Validar respostas antes de agir
+
+**Lição:** dá pra "conversar com o sistema" — mas o trabalho não é treinar IA, é construir as tools certas com escopo seguro.
+
+</div>
+
+</div>
+
+<div class="pt-2 text-sm opacity-70">
+Voltamos a fundo no bloco MCP.
+</div>
+
+---
+layout: image-right
+image: ./assets/caso-c-forms.jpg
+---
+
+<div class="text-5xl sbs-icon pb-2"><ph-clipboard-text /></div>
+
+# Caso C · Análise de inspeções
+
+**Cenário:** todo lote tem inspeção de qualidade. Os formulários têm campos estruturados (notas 0–10) e **texto livre** ("ferida na casca", "calibre irregular", "embarque atrasou"). Hoje, leitura manual.
+
+<div class="pt-6">
+
+**Pergunta natural:** *"E se a IA agrupasse os comentários por tema pra ver o que mais aparece?"*
+
+</div>
+
+<v-click>
+
+<div class="pt-4 text-xl">
+👋 <strong>Gerar texto, ou organizar texto?</strong>
+</div>
+
+</v-click>
+
+---
+layout: default
+---
+
+# Caso C · A análise honesta
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**Família que resolve:** pipeline com LLM — embedding + clustering + resumo.
+
+- **Embedding**: cada texto vira "coordenada" matemática
+- **Clustering**: agrupa textos próximos (mesmo tema)
+- **LLM**: lê o cluster e resume
+
+Não é "perguntar pro ChatGPT" — é **pipeline de software**.
+
+</div>
+
+<div>
+
+**O que precisa de humano:**
+- Rotular categorias finais (LLM sugere, humano valida)
+- Decidir o que fazer com cada padrão
+- Re-rodar quando padrões mudarem
+
+**Lição:** muita coisa "com IA" é na verdade pipeline. O LLM é uma peça, não o sistema inteiro.
+
+</div>
+
+</div>
+
+<div class="pt-2 text-sm opacity-70">
+Demo ao vivo desse caso no bloco 5.
+</div>
+
+<!-- BLOCO 3 · Anatomia de uma chamada LLM (5min) -->
+
+---
+layout: section
+---
+
+# 2 · Anatomia de uma chamada LLM
 
 ---
 layout: default
@@ -203,13 +358,13 @@ layout: center
 
 </v-click>
 
-<!-- BLOCO 3 · Padrões de integração (12min) -->
+<!-- BLOCO 4 · Padrões de integração (12min) -->
 
 ---
 layout: section
 ---
 
-# 2 · Padrões de integração
+# 3 · Padrões de integração
 
 O espectro completo.
 
@@ -424,13 +579,13 @@ Quando o problema é combinatório/numérico — LLM **não substitui** a matem�
 
 </div>
 
-<!-- BLOCO 4 · MCP — coração do módulo (20min) -->
+<!-- BLOCO 5 · MCP — coração do módulo (20min) -->
 
 ---
 layout: section
 ---
 
-# 3 · MCP
+# 4 · MCP
 
 Model Context Protocol — o coração de hoje.
 
@@ -721,13 +876,13 @@ Mesmo que o LLM mande DELETE, o banco recusa.
 Mesma arquitetura no Sítio Barreiras: role read-only no Postgres + tools modulares.
 </div>
 
-<!-- BLOCO 5 · Demo · análise de inspeção (12min) -->
+<!-- BLOCO 6 · Demo · análise de inspeção (12min) -->
 
 ---
 layout: section
 ---
 
-# 4 · Pipeline com IA
+# 5 · Pipeline com IA
 
 Demo · análise de inspeções (caso C).
 
@@ -810,13 +965,13 @@ DEMO. Rodar do terminal compartilhado. Mostrar tempo de execução (deve ficar a
 Se falhar: usar a saída salva em assets/inspecao-pipeline-output.md (a gerar antes da apresentação real).
 -->
 
-<!-- BLOCO 6 · Armadilhas + critério de escopo (5min) -->
+<!-- BLOCO 7 · Armadilhas + critério de escopo (5min) -->
 
 ---
 layout: section
 ---
 
-# 5 · Armadilhas e critério
+# 6 · Armadilhas e critério
 
 ---
 layout: default
@@ -895,13 +1050,13 @@ Não precisa responder TUDO antes de começar. Mas tem que <strong>saber a pergu
 
 </v-click>
 
-<!-- BLOCO 7 · Fechamento + Q&A (resto) -->
+<!-- BLOCO 8 · Fechamento + Q&A (resto) -->
 
 ---
 layout: section
 ---
 
-# 6 · Pra fechar
+# 7 · Pra fechar
 
 ---
 layout: center
