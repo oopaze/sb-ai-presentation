@@ -633,6 +633,7 @@ layout: default
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **"A IA vai aprender sozinha o nosso negócio"**
 
 *Não vai. Ela precisa que vocês ensinem.*
@@ -642,6 +643,7 @@ layout: default
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **"Vamos botar IA pra ler tudo do sistema"**
 
 *Sem escopo definido, é problema, não solução.*
@@ -651,6 +653,7 @@ layout: default
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **"O ChatGPT já faz isso"**
 
 *Faz num exemplo. Em produção é outra história.*
@@ -660,6 +663,7 @@ layout: default
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **"IA vai substituir a equipe que faz X"**
 
 *Quase nunca. Costuma acelerar, não substituir.*
@@ -768,49 +772,65 @@ layout: default
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-chat-text class="text-3xl sbs-icon block mx-auto" />
+
 **Chat de texto**
+
 <div class="opacity-70 text-xs pt-1">O básico — pergunta e resposta.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-image class="text-3xl sbs-icon block mx-auto" />
+
 **Vision**
+
 <div class="opacity-70 text-xs pt-1">Manda foto, ele descreve / interpreta.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-globe class="text-3xl sbs-icon block mx-auto" />
+
 **Buscar na web**
+
 <div class="opacity-70 text-xs pt-1">Info atualizada, com links.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-code class="text-3xl sbs-icon block mx-auto" />
+
 **Code interpreter**
+
 <div class="opacity-70 text-xs pt-1">Roda Python — analisa CSV, faz gráfico.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-palette class="text-3xl sbs-icon block mx-auto" />
+
 **DALL-E**
+
 <div class="opacity-70 text-xs pt-1">Gera imagem a partir de descrição.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-microphone class="text-3xl sbs-icon block mx-auto" />
+
 **Voz**
+
 <div class="opacity-70 text-xs pt-1">Fala com ele em vez de digitar.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-robot class="text-3xl sbs-icon block mx-auto" />
+
 **GPTs customizados**
+
 <div class="opacity-70 text-xs pt-1">Assistente especializado em algo seu.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded text-center">
 <ph-folder-open class="text-3xl sbs-icon block mx-auto" />
+
 **Projetos**
+
 <div class="opacity-70 text-xs pt-1">Organiza chats + arquivos por tema.</div>
 </div>
 
@@ -830,49 +850,65 @@ layout: default
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-list-bullets class="text-2xl sbs-icon" />
+
 **Resumir**
+
 <div class="opacity-70 pt-1">Relatório longo, ata, email gigante.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-pencil-line class="text-2xl sbs-icon" />
+
 **Escrever rascunho**
+
 <div class="opacity-70 pt-1">Email difícil, post, copy, proposta.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-translate class="text-2xl sbs-icon" />
+
 **Traduzir / adaptar tom**
+
 <div class="opacity-70 pt-1">Formal ↔ informal, técnico → leigo.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-table class="text-2xl sbs-icon" />
+
 **Estruturar**
+
 <div class="opacity-70 pt-1">Texto livre → tabela, checklist, JSON.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-lightbulb class="text-2xl sbs-icon" />
+
 **Brainstorm**
+
 <div class="opacity-70 pt-1">Listar opções, contra-argumentos.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-scales class="text-2xl sbs-icon" />
+
 **Comparar**
+
 <div class="opacity-70 pt-1">Propostas, fornecedores, dois textos.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-student class="text-2xl sbs-icon" />
+
 **Explicar**
+
 <div class="opacity-70 pt-1">Analogias, simplificar pra leigos.</div>
 </div>
 
 <div class="border border-gray-700 p-3 rounded">
 <ph-terminal class="text-2xl sbs-icon" />
+
 **Codar bobagem**
+
 <div class="opacity-70 pt-1">Fórmula Excel, regex, snippet pequeno.</div>
 </div>
 
@@ -945,6 +981,7 @@ layout: default
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **Decisão jurídica/médica/financeira sem humano**
 
 ChatGPT não é advogado, médico, contador. Use como rascunho — humano revisa.
@@ -954,6 +991,7 @@ ChatGPT não é advogado, médico, contador. Use como rascunho — humano revisa
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **Colar dado sensível sem sanitizar**
 
 CPF, senha, cliente real, contrato. Anonimize **antes** de colar.
@@ -963,6 +1001,7 @@ CPF, senha, cliente real, contrato. Anonimize **antes** de colar.
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **Copiar resposta sem ler**
 
 Ele alucina nomes, datas, números. **Sempre revisar antes de enviar/publicar.**
@@ -972,6 +1011,7 @@ Ele alucina nomes, datas, números. **Sempre revisar antes de enviar/publicar.**
 <div class="border border-red-500 rounded p-3">
 
 <ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+
 **Tratar como fonte da verdade**
 
 É um assistente, não um oráculo. Cruze com fontes oficiais quando importa.
