@@ -126,9 +126,40 @@
 
 ---
 
-## Bloco 6 · Fechamento + Q&A · 16min
+## Bloco 6 · Usando ChatGPT no dia-a-dia · 13min
 
-**Tempo-alvo:** 16min (3min recap, 3min convite, 10min Q&A — sobra tempo após cortar Caso A)
+**Tempo-alvo:** 13min
+
+**Vibe:** prático, hands-on. "Agora vocês saem com algo pra usar amanhã."
+
+**Falas-chave:**
+- "Esquece o que a empresa pode fazer. Agora é o que VOCÊ pode usar amanhã."
+- Como funciona a conversa: **"Conversa = histórico. Novo chat = começar do zero."** — repetir.
+- Limite de contexto: "se a conversa tá longa demais e ele tá se perdendo, abre chat novo e cola só o que importa."
+- Privacidade: "free e Plus → podem ser usados pra treinar. Empresa precisa de plano Team/Enterprise OU cuidado com o que cola."
+- No slide de ferramentas: "muito disso é Plus (US$ 20/mês). Vale conhecer mesmo se não usa."
+- Tarefas: "regra de bolso — se é ler/escrever/reorganizar texto, ele ajuda."
+- "Como pedir bem" é o slide mais importante desse bloco — pausa nele.
+- "O que nunca fazer" — não soar paternalista, são limites práticos.
+
+**Demos rápidas (mentais ou em tela se possível):**
+- "Pego uma ata de reunião fictícia e peço um resumo em 3 bullets"
+- "Pego uma frase técnica e peço versão pra leigos"
+- "Colo uma tabela bagunçada e peço pra estruturar"
+
+**Cronometragem:**
+- 0:44 — 0:45 → intro / mudança de lente
+- 0:45 — 0:48 → como uma conversa funciona
+- 0:48 — 0:51 → ferramentas do ChatGPT
+- 0:51 — 0:54 → tipos de tarefa
+- 0:54 — 0:56 → como pedir bem
+- 0:56 — 0:57 → o que nunca fazer
+
+---
+
+## Bloco 7 · Fechamento + Q&A · 10min
+
+**Tempo-alvo:** 10min (3min recap, 2min convite, 5min Q&A)
 
 **Falas-chave:**
 - No recap: "se vocês só lembrarem dessas 4 coisas, missão cumprida."
@@ -140,6 +171,6 @@
 - "Vocês usam IA na sua empresa?" → resposta honesta, exemplo concreto.
 
 **Cronometragem:**
-- 0:44 — 0:47 → recap (4 takeaways)
-- 0:47 — 0:50 → convite ao Mod 2
-- 0:50 — 1:00 → Q&A
+- 0:57 — 1:00 → recap (4 takeaways)
+- 1:00 — 1:02 → convite ao Mod 2
+- 1:02 — 1:07 → Q&A

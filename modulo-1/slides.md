@@ -89,6 +89,11 @@ layout: default
 
 <div class="flex items-center gap-4">
   <div class="agenda-num">5</div>
+  <div class="text-lg">Usando ChatGPT no dia-a-dia</div>
+</div>
+
+<div class="flex items-center gap-4">
+  <div class="agenda-num">6</div>
   <div class="text-lg">Recapitulando + perguntas</div>
 </div>
 
@@ -767,13 +772,301 @@ Aqui é onde a Produto/gerente devem se sentir armadas.
 "Vocês não precisam dar resposta na hora. Façam as perguntas, levem a discussão pra outro momento."
 -->
 
-<!-- BLOCO 6 · Fechamento + Q&A (10min) -->
+<!-- BLOCO 6 · Usando ChatGPT no dia-a-dia (13min) -->
 
 ---
 layout: section
 ---
 
-# 5 · Recapitulando
+# 5 · Usando ChatGPT no dia-a-dia
+
+A caixa de ferramentas que você já tem.
+
+---
+layout: default
+---
+
+# Como uma conversa funciona
+
+<div class="grid grid-cols-2 gap-6 pt-4">
+
+<div>
+
+**Cada conversa é um histórico que ele relê.**
+
+A cada mensagem sua, ele lê **tudo o que veio antes** naquela conversa e prediz a próxima resposta.
+
+</div>
+
+<div>
+
+**Ele NÃO aprende entre conversas.**
+
+Abrir um chat novo = começar do zero. Ele esquece o que você falou no chat anterior.
+
+(A função "Memória" do ChatGPT é opt-in e guarda só algumas coisas explícitas.)
+
+</div>
+
+</div>
+
+<div class="pt-8 grid grid-cols-2 gap-6 text-sm">
+
+<div class="border border-gray-700 p-3 rounded">
+
+<ph-warning class="inline text-xl sbs-icon" /> **Limite de contexto**
+
+Conversa muito longa → ele começa a esquecer o começo. Quando isso atrapalhar, abre um chat novo e cola só o que importa.
+
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+
+<ph-info class="inline text-xl sbs-icon" /> **Cada chat é privado**
+
+Por padrão, conversas do free/Plus podem ser usadas no treinamento futuro. Empresa = use ChatGPT Team/Enterprise (opt-out) ou cuidado com dado sensível.
+
+</div>
+
+</div>
+
+<!--
+Frase pra repetir: "Conversa = histórico. Novo chat = começar do zero."
+-->
+
+---
+layout: default
+---
+
+# Ferramentas dentro do ChatGPT (hoje)
+
+<div class="grid grid-cols-4 gap-3 pt-4 text-sm">
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-chat-text class="text-3xl sbs-icon block mx-auto" />
+**Chat de texto**
+<div class="opacity-70 text-xs pt-1">O básico — pergunta e resposta.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-image class="text-3xl sbs-icon block mx-auto" />
+**Vision**
+<div class="opacity-70 text-xs pt-1">Manda foto, ele descreve / interpreta.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-globe class="text-3xl sbs-icon block mx-auto" />
+**Buscar na web**
+<div class="opacity-70 text-xs pt-1">Info atualizada, com links.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-code class="text-3xl sbs-icon block mx-auto" />
+**Code interpreter**
+<div class="opacity-70 text-xs pt-1">Roda Python — analisa CSV, faz gráfico.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-palette class="text-3xl sbs-icon block mx-auto" />
+**DALL-E**
+<div class="opacity-70 text-xs pt-1">Gera imagem a partir de descrição.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-microphone class="text-3xl sbs-icon block mx-auto" />
+**Voz**
+<div class="opacity-70 text-xs pt-1">Fala com ele em vez de digitar.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-robot class="text-3xl sbs-icon block mx-auto" />
+**GPTs customizados**
+<div class="opacity-70 text-xs pt-1">Assistente especializado em algo seu.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded text-center">
+<ph-folder-open class="text-3xl sbs-icon block mx-auto" />
+**Projetos**
+<div class="opacity-70 text-xs pt-1">Organiza chats + arquivos por tema.</div>
+</div>
+
+</div>
+
+<div class="pt-4 text-center opacity-70 text-sm">
+Maioria disso é Plus (US$ 20/mês) ou Team. Vale conhecer mesmo se ainda não usa.
+</div>
+
+---
+layout: default
+---
+
+# Tipos de tarefa em que ele brilha
+
+<div class="grid grid-cols-4 gap-3 pt-4 text-sm">
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-list-bullets class="text-2xl sbs-icon" />
+**Resumir**
+<div class="opacity-70 pt-1">Relatório longo, ata, email gigante.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-pencil-line class="text-2xl sbs-icon" />
+**Escrever rascunho**
+<div class="opacity-70 pt-1">Email difícil, post, copy, proposta.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-translate class="text-2xl sbs-icon" />
+**Traduzir / adaptar tom**
+<div class="opacity-70 pt-1">Formal ↔ informal, técnico → leigo.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-table class="text-2xl sbs-icon" />
+**Estruturar**
+<div class="opacity-70 pt-1">Texto livre → tabela, checklist, JSON.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-lightbulb class="text-2xl sbs-icon" />
+**Brainstorm**
+<div class="opacity-70 pt-1">Listar opções, contra-argumentos.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-scales class="text-2xl sbs-icon" />
+**Comparar**
+<div class="opacity-70 pt-1">Propostas, fornecedores, dois textos.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-student class="text-2xl sbs-icon" />
+**Explicar**
+<div class="opacity-70 pt-1">Analogias, simplificar pra leigos.</div>
+</div>
+
+<div class="border border-gray-700 p-3 rounded">
+<ph-terminal class="text-2xl sbs-icon" />
+**Codar bobagem**
+<div class="opacity-70 pt-1">Fórmula Excel, regex, snippet pequeno.</div>
+</div>
+
+</div>
+
+<div class="pt-4 text-center text-lg">
+<strong>Regra:</strong> se a tarefa é "ler / escrever / reorganizar texto" — provavelmente ele ajuda.
+</div>
+
+---
+layout: default
+---
+
+# Como pedir bem
+
+<div class="grid grid-cols-2 gap-4 pt-4">
+
+<div class="border border-gray-700 p-4 rounded">
+
+### 1. Dê contexto
+
+Sem contexto, ele chuta. Com contexto, ele acerta.
+
+*"Eu sou inspetor de qualidade. Quero um email pro fornecedor X reclamando do lote Y, tom firme mas respeitoso."*
+
+</div>
+
+<div class="border border-gray-700 p-4 rounded">
+
+### 2. Itere
+
+Primeira resposta é raramente a final. Diga **o que tá errado**:
+
+*"Tá longo demais — corta pra 5 frases."*
+*"Mais formal."*
+*"Refaz mantendo X mas tirando Y."*
+
+</div>
+
+<div class="border border-gray-700 p-4 rounded">
+
+### 3. Sempre revise
+
+Ele inventa números, nomes, datas. **Confira antes de enviar.**
+
+Especialmente: estatísticas, citações, leis, "fontes".
+
+</div>
+
+<div class="border border-gray-700 p-4 rounded">
+
+### 4. Não cole dado sensível
+
+Sem CPF, senha, cliente real, contrato confidencial.
+
+Anonimize antes: *"Cliente A", "fornecedor B", "valor X"*.
+
+</div>
+
+</div>
+
+---
+layout: default
+---
+
+# O que NUNCA fazer
+
+<div class="grid grid-cols-2 gap-4 pt-4 text-sm">
+
+<div class="border border-red-500 rounded p-3">
+
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**Decisão jurídica/médica/financeira sem humano**
+
+ChatGPT não é advogado, médico, contador. Use como rascunho — humano revisa.
+
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**Colar dado sensível sem sanitizar**
+
+CPF, senha, cliente real, contrato. Anonimize **antes** de colar.
+
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**Copiar resposta sem ler**
+
+Ele alucina nomes, datas, números. **Sempre revisar antes de enviar/publicar.**
+
+</div>
+
+<div class="border border-red-500 rounded p-3">
+
+<ph-warning-octagon class="text-2xl text-red-600 inline align-middle" />
+**Tratar como fonte da verdade**
+
+É um assistente, não um oráculo. Cruze com fontes oficiais quando importa.
+
+</div>
+
+</div>
+
+<div class="pt-6 text-center opacity-70 text-sm">
+Mesmo assim, vale começar a usar. Erro com revisão = aprendizado. Erro sem revisão = problema.
+</div>
+
+<!-- BLOCO 7 · Fechamento + Q&A (10min) -->
+
+---
+layout: section
+---
+
+# 6 · Recapitulando
 
 ---
 layout: default
