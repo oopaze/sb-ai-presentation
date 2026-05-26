@@ -1,0 +1,17 @@
+# Projeto de demo (app completo, mantido fora do repo de apresentações)
+apresentacao-2/organizador-contas-main/
+
+# Artefatos das APIs de demo
+**/__pycache__/
+**/*.pyc
+**/todos.json
+**/.venv/
+**/venv/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
