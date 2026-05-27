@@ -1,7 +1,20 @@
 .superpowers/
 .DS_Store
+Thumbs.db
 node_modules/
 __pycache__/
+**/__pycache__/
+**/*.pyc
 .venv/
+**/venv/
+**/.venv/
 .env
 dist/
+.vscode/
+.idea/
+
+# Projeto de demo (app completo, mantido fora do repo de apresentações)
+apresentacao-2/organizador-contas-main/
+
+# Artefatos das APIs de demo
+**/todos.json

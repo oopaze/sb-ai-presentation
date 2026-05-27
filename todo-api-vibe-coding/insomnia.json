@@ -1,0 +1,90 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-05-26",
+  "__export_source": "todo-api",
+  "resources": [
+    {
+      "_id": "wrk_todo_api",
+      "_type": "workspace",
+      "name": "Todo API",
+      "description": "Todo bounded context — CRUD endpoints",
+      "scope": "collection"
+    },
+    {
+      "_id": "env_base",
+      "_type": "environment",
+      "parentId": "wrk_todo_api",
+      "name": "Base",
+      "data": {
+        "base_url": "http://localhost:8000"
+      }
+    },
+    {
+      "_id": "fld_todos",
+      "_type": "request_group",
+      "parentId": "wrk_todo_api",
+      "name": "Todos"
+    },
+    {
+      "_id": "req_create_todo",
+      "_type": "request",
+      "parentId": "fld_todos",
+      "name": "Create Todo",
+      "method": "POST",
+      "url": "{{ _.base_url }}/todos/",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"title\": \"Buy milk\",\n  \"description\": \"From the store\",\n  \"status\": \"pending\"\n}"
+      }
+    },
+    {
+      "_id": "req_list_todos",
+      "_type": "request",
+      "parentId": "fld_todos",
+      "name": "List Todos",
+      "method": "GET",
+      "url": "{{ _.base_url }}/todos/",
+      "headers": [],
+      "body": {}
+    },
+    {
+      "_id": "req_get_todo",
+      "_type": "request",
+      "parentId": "fld_todos",
+      "name": "Get Todo by ID",
+      "method": "GET",
+      "url": "{{ _.base_url }}/todos/1",
+      "headers": [],
+      "body": {}
+    },
+    {
+      "_id": "req_update_todo",
+      "_type": "request",
+      "parentId": "fld_todos",
+      "name": "Update Todo",
+      "method": "PUT",
+      "url": "{{ _.base_url }}/todos/1",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"status\": \"in_progress\"\n}"
+      }
+    },
+    {
+      "_id": "req_delete_todo",
+      "_type": "request",
+      "parentId": "fld_todos",
+      "name": "Delete Todo",
+      "method": "DELETE",
+      "url": "{{ _.base_url }}/todos/1",
+      "headers": [],
+      "body": {}
+    }
+  ]
+}

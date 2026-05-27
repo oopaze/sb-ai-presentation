@@ -24,6 +24,8 @@ pnpm dev:m2   # abre Módulo 2
 ```
 modulo-1/, modulo-2/        Slides Slidev (slides.md) e roteiro (notas.md)
 demos/                       Demos Python rodáveis (Mod 2)
+todo-api-sdd/                API de tarefas construída com SDD (demo Mod 2)
+todo-api-vibe-coding/        Mesma API construída via vibe coding (comparação)
 minissistema/                Descrição do SBS fictício (framing dos slides)
 playbook/                    Guia rápido de avaliação de propostas de IA
 referencias.md               Leituras recomendadas
